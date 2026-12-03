@@ -3,8 +3,8 @@
 > Shared log for every AI agent working in this vault. Newest entry on top. Format and rules: `x/AGENTS.md`.
 
 ### 2026-12-02 · Claude Code (Marathon field guide)
-- Did: Built a Marathon field guide as a private Artifact (https://claude.ai/artifact/3WsXUrQXi5qj94r9n33aPQ) with the design-taste and three.js skills: a live 3D Runner Shell viewer, the run loop, the six shells, the zones and first-run habits. No vault notes were created. Researched from Insider Gaming, Beebom, games.gg and launch-week search summaries.
-- Decided: Left unconfirmed facts (extraction timers, Heat numbers, faction contract order, Cryo Archive unlock) listed on the page instead of guessing. Bungie's own starter-tips page would not load. Skipped the taste skill's full gate scripts because this is a one-off page, not a client site.
+- Did: Built a Marathon field guide as a private Artifact (https://claude.ai/artifact/3WsXUrQXi5qj94r9n33aPQ) with the design-taste and three.js skills: a live 3D Runner Shell viewer, the run loop, the six shells, the zones and first-run habits. No vault notes were created. Rebuilt (v2) from the Dec 2, 2026 beginner guide Dave pasted, which replaced my launch-week research.
+- Decided: Dave's pasted guide is the source of truth. Its caveats (Symbiosis not live yet, Duos queue, Outpost unlock level) are on the page. Skipped the taste skill's full gate scripts because this is a one-off page, not a client site.
 - Open / needs Dave: Asked on a Wednesday at 6:37pm, during BUS 10 live class time, and Marathon is on the Not now list. Catch-up quizzes, Exam #1 and the Hondo case are still the top priority.
 
 ### 2026-11-27 · Claude Code (Journal folder and template)
