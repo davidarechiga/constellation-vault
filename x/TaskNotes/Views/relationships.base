@@ -50,7 +50,7 @@ views:
     filters:
       and:
         - file.hasTag("task")
-        - file.inFolder("A - The Observatory/Documentation/Templates") != true
+        - file.inFolder("Starting Over Archive") != true
         - file.hasLink(this.file) && list(note.projects).map(file(value.replace(/^\[[^\]]+\]\((.*)\)$/, "$1").replace(/%20/g, " ")).asLink()).contains(this.file.asLink())
     order:
       - status
@@ -76,7 +76,7 @@ views:
     filters:
       and:
         - file.hasTag("task")
-        - file.inFolder("A - The Observatory/Documentation/Templates") != true
+        - file.inFolder("Starting Over Archive") != true
         - file.hasLink(this.file) && note.recurrence_parent && file(note.recurrence_parent.replace(/^\[[^\]]+\]\((.*)\)$/, "$1").replace(/%20/g, " ")).asLink() == this.file.asLink()
     order:
       - status
@@ -99,7 +99,7 @@ views:
     name: "Projects"
     filters:
       and:
-        - file.inFolder("A - The Observatory/Documentation/Templates") != true
+        - file.inFolder("Starting Over Archive") != true
         - list(this.projects).map(file(value.replace(/^\[[^\]]+\]\((.*)\)$/, "$1").replace(/%20/g, " ")).asLink()).contains(file.asLink())
     order:
       - status
@@ -119,7 +119,7 @@ views:
     filters:
       and:
         - file.hasTag("task")
-        - file.inFolder("A - The Observatory/Documentation/Templates") != true
+        - file.inFolder("Starting Over Archive") != true
         - list(this.note.blockedBy).map(file(if(value.isType("object"), value.uid, value)).asLink()).contains(file.asLink())
     order:
       - status
@@ -142,7 +142,7 @@ views:
     filters:
       and:
         - file.hasTag("task")
-        - file.inFolder("A - The Observatory/Documentation/Templates") != true
+        - file.inFolder("Starting Over Archive") != true
         - list(note.blockedBy).map(file(if(value.isType("object"), value.uid, value)).asLink()).contains(this.file.asLink())
     order:
       - status
