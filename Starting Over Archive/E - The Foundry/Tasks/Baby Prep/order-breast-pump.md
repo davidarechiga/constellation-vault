@@ -1,6 +1,6 @@
 ---
 tags:
-  - task
+  - archive-task
   - baby
   - critical
   - archive/foundry/tasks/baby-prep
@@ -11,8 +11,9 @@ due: 2026-02-13
 owner: Camille
 projects:
   - "[[1 Baby Prep - Cyrus]]"
-dateModified: 2026-02-08T15:18:37.963-08:00
+dateModified: 2026-12-03T16:24:32.500-08:00
 completedDate: 2026-02-08
+id: mx88reuf
 ---
 
 # Order Breast Pump Through Insurance

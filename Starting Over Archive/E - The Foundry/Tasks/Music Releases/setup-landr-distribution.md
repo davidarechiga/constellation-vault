@@ -1,6 +1,6 @@
 ---
 tags:
-  - task
+  - archive-task
   - music
   - archive/foundry/tasks/music-releases
 title: Set Up LANDR Distribution
@@ -10,8 +10,9 @@ due: 2026-03-01
 owner: David
 projects:
   - "[[Starting Over Archive/E - The Foundry/Tasks/Music Releases/Music Releases]]"
-dateModified: 2026-11-13T12:19:26.820-08:00
+dateModified: 2026-12-03T16:24:35.306-08:00
 completedDate: 2026-11-13
+id: mx88rh0n
 ---
 
 # Set Up LANDR Distribution

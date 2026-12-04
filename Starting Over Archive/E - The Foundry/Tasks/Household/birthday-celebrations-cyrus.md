@@ -1,6 +1,6 @@
 ---
 tags:
-  - task
+  - archive-task
   - household
   - baby
   - recurring
@@ -12,6 +12,8 @@ due: recurring-annual
 owner: David
 projects:
   - "[[4 👶 Cyrus]]"
+dateModified: 2026-12-03T16:24:32.239-08:00
+id: mx88renf
 ---
 
 # Birthday Celebrations (Cyrus)

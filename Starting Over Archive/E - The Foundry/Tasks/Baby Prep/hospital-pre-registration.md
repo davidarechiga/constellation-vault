@@ -1,6 +1,6 @@
 ---
 tags:
-  - task
+  - archive-task
   - baby
   - critical
   - archive/foundry/tasks/baby-prep
@@ -11,8 +11,9 @@ due: 2026-02-15
 owner: Camille
 projects:
   - "[[1 Baby Prep - Cyrus]]"
-dateModified: 2026-03-08T11:50:49.814-07:00
+dateModified: 2026-12-03T16:24:33.563-08:00
 completedDate: 2026-03-08
+id: mx88rfo8
 ---
 
 # Hospital Pre-Registration

@@ -2,7 +2,7 @@
 tags:
   - music
   - musicrelease
-  - task
+  - archive-task
   - archive/foundry/tasks/music-releases
 title: Only Talks 2 Ghosts Album Release
 status: open
@@ -11,7 +11,8 @@ due: 2026-08-15
 owner: David
 projects:
   - "[[Starting Over Archive/E - The Foundry/Tasks/Music Releases/Music Releases]]"
-dateModified: 2026-03-21T10:35:51.738-07:00
+dateModified: 2026-12-03T16:24:33.200-08:00
+id: mx88rfdw
 ---
 
 # Only Talks 2 Ghosts Album Release

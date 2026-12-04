@@ -1,6 +1,6 @@
 ---
 tags:
-  - task
+  - archive-task
   - ancestry
   - archive/foundry/tasks/ancestry-research
 title: Export Ancestry Data
@@ -10,6 +10,8 @@ due: 2026-04-01
 owner: David
 projects:
   - "[[Starting Over Archive/E - The Foundry/Tasks/Ancestry Research/Ancestry Research]]"
+dateModified: 2026-12-03T16:24:33.715-08:00
+id: mx88rfsg
 ---
 
 ## Context

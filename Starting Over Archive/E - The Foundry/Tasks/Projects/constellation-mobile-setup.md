@@ -1,6 +1,6 @@
 ---
 tags:
-  - task
+  - archive-task
   - project
   - constellation
   - archive/foundry/tasks/projects
@@ -11,6 +11,8 @@ due: 2026-03-15
 owner: David
 projects:
   - "[[Starting Over Archive/E - The Foundry/Tasks/Constellation Mobile/Constellation Mobile]]"
+dateModified: 2026-12-03T16:24:34.195-08:00
+id: mx88rg5o
 ---
 
 # Constellation Mobile - Claude Code Setup

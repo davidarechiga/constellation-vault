@@ -1,6 +1,6 @@
 ---
 tags:
-  - task
+  - archive-task
   - safety
   - archive/foundry/tasks/baby-prep
 title: CPR/First Aid Certification
@@ -9,8 +9,9 @@ priority: high
 due: 2026-04-15
 owner: Shared
 projects: []
-dateModified: 2026-11-14T00:56:24.723-08:00
+dateModified: 2026-12-03T16:24:34.462-08:00
 completedDate: 2026-11-14
+id: mx88rgd3
 ---
 
 # CPR/First Aid Certification

@@ -1,6 +1,6 @@
 ---
 tags:
-  - task
+  - archive-task
   - baby
   - archive/foundry/tasks/baby-prep
 title: Find New Dad Support Group
@@ -10,8 +10,9 @@ due: 2026-02-15
 owner: David
 projects:
   - "[[1 Baby Prep - Cyrus]]"
-dateModified: 2026-02-08T16:34:12.120-08:00
+dateModified: 2026-12-03T16:24:34.371-08:00
 completedDate: 2026-02-08
+id: mx88rgad
 ---
 
 # Find New Dad Support Group

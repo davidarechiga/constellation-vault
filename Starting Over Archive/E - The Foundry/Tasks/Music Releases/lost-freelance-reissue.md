@@ -1,6 +1,6 @@
 ---
 tags:
-  - task
+  - archive-task
   - music
   - archive/foundry/tasks/music-releases
 title: The Lost Freelance Album Reissue
@@ -10,6 +10,8 @@ due: 2026-11-01
 owner: David
 projects:
   - "[[Starting Over Archive/E - The Foundry/Tasks/Music Releases/Music Releases]]"
+dateModified: 2026-12-03T16:24:36.589-08:00
+id: mx88ri06
 ---
 
 # The Lost Freelance Album Reissue

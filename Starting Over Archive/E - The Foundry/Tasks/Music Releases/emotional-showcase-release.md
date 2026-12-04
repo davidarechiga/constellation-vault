@@ -1,6 +1,6 @@
 ---
 tags:
-  - task
+  - archive-task
   - music
   - archive/foundry/tasks/music-releases
 title: Emotional Showcase EP Release
@@ -10,6 +10,8 @@ due: 2026-04-30
 owner: David
 projects:
   - "[[Starting Over Archive/E - The Foundry/Tasks/Music Releases/Music Releases]]"
+dateModified: 2026-12-03T16:24:35.867-08:00
+id: mx88rhg8
 ---
 
 # Emotional Showcase EP Release

@@ -1,6 +1,6 @@
 ---
 tags:
-  - task
+  - archive-task
   - ancestry
   - archive/foundry/tasks/ancestry-research
 title: Fill Research Gaps
@@ -10,6 +10,8 @@ due: 2026-05-15
 owner: David
 projects:
   - "[[Starting Over Archive/E - The Foundry/Tasks/Ancestry Research/Ancestry Research]]"
+dateModified: 2026-12-03T16:24:32.722-08:00
+id: mx88rf0v
 ---
 
 ## Context

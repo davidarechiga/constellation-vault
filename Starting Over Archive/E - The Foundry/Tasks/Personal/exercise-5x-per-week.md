@@ -1,6 +1,6 @@
 ---
 tags:
-  - task
+  - archive-task
   - habit
   - personal
   - fitness
@@ -12,6 +12,8 @@ due: "recurring-weekly"
 owner: David
 projects:
   - "[[1 🛫 Personal Growth]]"
+dateModified: 2026-12-03T16:24:35.381-08:00
+id: mx88rh2q
 ---
 
 # Exercise 5x Per Week

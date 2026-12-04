@@ -1,6 +1,6 @@
 ---
 tags:
-  - task
+  - archive-task
   - household
   - recurring
   - archive/foundry/tasks/household
@@ -11,6 +11,8 @@ due: "recurring-wednesday"
 owner: David
 projects:
   - "[[5 🏡 Household]]"
+dateModified: 2026-12-03T16:24:36.708-08:00
+id: mx88ri3c
 ---
 
 # Weekly Waste Management

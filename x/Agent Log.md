@@ -3,6 +3,7 @@
 > Shared log for every AI agent working in this vault. Newest entry on top. Format and rules: `x/AGENTS.md`.
 
 ### 2026-12-03 · Claude Code (TaskNotes cleanup)
+- Update: Views didn't hide the old tasks on the phone app, so retagged 60 archived notes in frontmatter: `task` -> `archive-task` (two body examples left alone). The phone app had also been adding `id`/`dateModified` to those notes; committed with them. `tag:#archive-task` finds them. Live tasks still empty.
 - Did: Found why Dave's phone task app showed 27 stale Feb 2026 tasks: TaskNotes identifies tasks by the `task` tag, and the pre-reset tasks in `Starting Over Archive/` (E - The Foundry/Tasks, ~55 notes) still carry it. The views also filtered on the old `A - The Observatory/...` template path. Changed that filter to exclude `Starting Over Archive` in all `x/TaskNotes/Views/*.base`.
 - Decided: Fixed at the view level (reversible, no archive notes touched). The live Tasks folder (`x/TaskNotes/Tasks`) doesn't exist yet and is empty; no tasks seeded yet.
 - Open / needs Dave: Check whether the phone app respects the views. If it still shows the old tasks, the fix is the TaskNotes plugin's excluded-folders setting (`.obsidian`, so Dave's call) or retagging archived tasks. Then seed real tasks from [[Priorities]] and [[Catch Up Plan]].

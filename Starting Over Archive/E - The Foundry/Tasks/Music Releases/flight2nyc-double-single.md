@@ -1,6 +1,6 @@
 ---
 tags:
-  - task
+  - archive-task
   - music
   - archive/foundry/tasks/music-releases
 title: Flight2NYC Double Single Release
@@ -10,6 +10,8 @@ due: 2026-06-30
 owner: David
 projects:
   - "[[Starting Over Archive/E - The Foundry/Tasks/Music Releases/Music Releases]]"
+dateModified: 2026-12-03T16:24:32.330-08:00
+id: mx88rept
 ---
 
 # Flight2NYC Double Single Release

@@ -1,6 +1,6 @@
 ---
 tags:
-  - task
+  - archive-task
   - relationship
   - habit
   - archive/foundry/tasks/relationship
@@ -11,6 +11,8 @@ due: "recurring-daily"
 owner: Shared
 projects:
   - "[[2 🥰 Camille]]"
+dateModified: 2026-12-03T16:24:35.628-08:00
+id: mx88rh9h
 ---
 
 # Daily 15-Min Check-In with Camille

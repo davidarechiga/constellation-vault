@@ -1,6 +1,6 @@
 ---
 tags:
-  - task
+  - archive-task
   - habit
   - personal
   - wellness
@@ -12,6 +12,8 @@ due: "recurring-weekly-sunday"
 owner: David
 projects:
   - "[[1 🛫 Personal Growth]]"
+dateModified: 2026-12-03T16:24:36.498-08:00
+id: mx88rhxo
 ---
 
 # Sunday Evening Self-Care Ritual

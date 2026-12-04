@@ -1,6 +1,6 @@
 ---
 tags:
-  - task
+  - archive-task
   - project
   - music
   - archive/foundry/tasks/projects
@@ -11,6 +11,8 @@ due: "2026-08-01"
 owner: David
 projects:
   - "[[(Overview) 2025 Release Schedule]]"
+dateModified: 2026-12-03T16:24:34.814-08:00
+id: mx88rgmz
 ---
 
 # Music Album Production - Next Milestone

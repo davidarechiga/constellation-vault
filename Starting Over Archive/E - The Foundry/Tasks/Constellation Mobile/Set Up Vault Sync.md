@@ -2,7 +2,7 @@
 status: done
 priority: medium
 tags:
-  - task
+  - archive-task
   - personal
   - archive/foundry/tasks/constellation-mobile
 projects:
@@ -11,6 +11,8 @@ due: 2026-03-31
 completedDate: 2026-03-19
 taskSourceType: taskNotes
 owner: David
+dateModified: 2026-12-03T16:24:36.387-08:00
+id: mx88rhuf
 ---
 
 # Set Up Vault Sync (Phase 4)

@@ -1,6 +1,6 @@
 ---
 tags:
-  - task
+  - archive-task
   - baby
   - archive/foundry/tasks/baby-prep
 title: Infant Care Basics Practice
@@ -10,7 +10,8 @@ due: 2026-03-01
 owner: Shared
 projects:
   - "[[1 Baby Prep - Cyrus]]"
-dateModified: 2026-11-13T12:19:31.652-08:00
+dateModified: 2026-12-03T16:24:37.290-08:00
+id: mx88rijr
 ---
 
 # Infant Care Basics Practice

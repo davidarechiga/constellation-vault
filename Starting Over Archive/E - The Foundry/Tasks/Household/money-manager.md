@@ -1,6 +1,6 @@
 ---
 tags:
-  - task
+  - archive-task
   - household
   - recurring
   - archive/foundry/tasks/household
@@ -11,6 +11,8 @@ due: recurring-monthly
 owner: David
 projects:
   - "[[5 🏡 Household]]"
+dateModified: 2026-12-03T16:24:33.639-08:00
+id: mx88rfqc
 ---
 
 # Money Manager

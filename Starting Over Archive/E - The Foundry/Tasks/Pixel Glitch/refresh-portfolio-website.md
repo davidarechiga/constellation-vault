@@ -1,6 +1,6 @@
 ---
 tags:
-  - task
+  - archive-task
   - studio
   - archive/foundry/tasks/pixel-glitch
 title: Refresh Portfolio Website
@@ -10,6 +10,8 @@ due: 2026-09-30
 owner: David
 projects:
   - "[[pixelglitch creative studio]]"
+dateModified: 2026-12-03T16:24:32.417-08:00
+id: mx88res6
 ---
 
 # Refresh Portfolio Website

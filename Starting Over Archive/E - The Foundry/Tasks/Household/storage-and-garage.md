@@ -1,6 +1,6 @@
 ---
 tags:
-  - task
+  - archive-task
   - household
   - recurring
   - archive/foundry/tasks/household
@@ -11,6 +11,8 @@ due: recurring-seasonal
 owner: David
 projects:
   - "[[5 🏡 Household]]"
+dateModified: 2026-12-03T16:24:36.043-08:00
+id: mx88rhkw
 ---
 
 # Storage & Garage

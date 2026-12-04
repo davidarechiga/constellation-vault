@@ -2,7 +2,7 @@
 status: done
 priority: medium
 tags:
-  - task
+  - archive-task
   - baby
   - archive/foundry/tasks/baby-prep
 projects:
@@ -11,6 +11,8 @@ due: 2026-03-01
 completedDate: 2026-02-09
 taskSourceType: taskNotes
 owner: David
+dateModified: 2026-12-03T16:24:36.807-08:00
+id: mx88ri6b
 ---
 
 # Buy Blood Pressure Monitor

@@ -1,6 +1,6 @@
 ---
 tags:
-  - task
+  - archive-task
   - career
   - research
   - archive/foundry/tasks/career-transition
@@ -11,6 +11,8 @@ due: 2026-02-28
 owner: David
 projects:
   - "[[Career Transition 2026]]"
+dateModified: 2026-12-03T16:24:36.899-08:00
+id: mx88ri8s
 ---
 
 # Research 5 Target Companies

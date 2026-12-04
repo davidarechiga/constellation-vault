@@ -1,6 +1,6 @@
 ---
 tags:
-  - task
+  - archive-task
   - personal
   - archive/foundry/tasks/constellation-mobile
 title: Configure SSH Access from Mobile
@@ -10,6 +10,8 @@ due: 2026-02-28
 owner: David
 projects:
   - "[[Starting Over Archive/E - The Foundry/Tasks/Constellation Mobile/Constellation Mobile]]"
+dateModified: 2026-12-03T16:24:36.124-08:00
+id: mx88rhn9
 ---
 
 # Configure SSH Access from Mobile (Phase 2)

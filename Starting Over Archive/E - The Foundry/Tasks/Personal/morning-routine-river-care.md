@@ -1,6 +1,6 @@
 ---
 tags:
-  - task
+  - archive-task
   - habit
   - personal
   - pet
@@ -13,6 +13,8 @@ owner: David
 projects:
   - "[[1 🛫 Personal Growth]]"
   - "[[3 🐶 River]]"
+dateModified: 2026-12-03T16:24:37.057-08:00
+id: mx88rid2
 ---
 
 # Morning Routine + River Care

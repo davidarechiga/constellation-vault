@@ -1,6 +1,6 @@
 ---
 tags:
-  - task
+  - archive-task
   - studio
   - archive/foundry/tasks/pixel-glitch
 title: Expand Client Portfolio
@@ -10,6 +10,8 @@ due: 2026-06-30
 owner: David
 projects:
   - "[[pixelglitch creative studio]]"
+dateModified: 2026-12-03T16:24:32.966-08:00
+id: mx88rf7f
 ---
 
 # Expand Client Portfolio

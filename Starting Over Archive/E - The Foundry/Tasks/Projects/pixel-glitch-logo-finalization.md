@@ -1,6 +1,6 @@
 ---
 tags:
-  - task
+  - archive-task
   - project
   - design
   - pixelglitch
@@ -12,6 +12,8 @@ due: "2026-03-31"
 owner: David
 projects:
   - "[[pixel glitch creative studio]]"
+dateModified: 2026-12-03T16:24:34.284-08:00
+id: mx88rg81
 ---
 
 # Pixel Glitch - Logo Finalization

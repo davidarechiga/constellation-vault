@@ -2,7 +2,7 @@
 status: done
 priority: high
 tags:
-  - task
+  - archive-task
   - baby
   - critical
   - archive/foundry/tasks/baby-prep
@@ -12,7 +12,8 @@ due: 2026-02-11
 completedDate: 2026-02-21
 taskSourceType: taskNotes
 owner: David
-dateModified: 2026-02-10T16:23:05.855-08:00
+dateModified: 2026-12-03T16:24:34.553-08:00
+id: mx88rgfn
 ---
 
 # Car Seat Installation

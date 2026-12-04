@@ -2,7 +2,7 @@
 status: done
 priority: high
 tags:
-  - task
+  - archive-task
   - ancestry
   - archive/foundry/tasks/ancestry-research
 projects:
@@ -11,6 +11,8 @@ due: 2026-03-17
 completedDate: 2026-03-23
 taskSourceType: taskNotes
 owner: David
+dateModified: 2026-12-03T16:24:37.208-08:00
+id: mx88rihd
 ---
 
 ## Context

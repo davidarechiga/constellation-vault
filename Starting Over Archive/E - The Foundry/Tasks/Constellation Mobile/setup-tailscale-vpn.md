@@ -1,6 +1,6 @@
 ---
 tags:
-  - task
+  - archive-task
   - personal
   - archive/foundry/tasks/constellation-mobile
 title: Set Up Tailscale VPN
@@ -10,6 +10,8 @@ due: 2026-02-20
 owner: David
 projects:
   - "[[Starting Over Archive/E - The Foundry/Tasks/Constellation Mobile/Constellation Mobile]]"
+dateModified: 2026-12-03T16:24:33.115-08:00
+id: mx88rfbr
 ---
 
 # Set Up Tailscale VPN (Phase 1)

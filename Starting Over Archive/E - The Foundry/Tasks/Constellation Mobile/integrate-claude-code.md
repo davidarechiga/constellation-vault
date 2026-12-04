@@ -1,6 +1,6 @@
 ---
 tags:
-  - task
+  - archive-task
   - personal
   - archive/foundry/tasks/constellation-mobile
 title: Integrate Claude Code on Mobile
@@ -10,6 +10,8 @@ due: 2026-03-15
 owner: David
 projects:
   - "[[Starting Over Archive/E - The Foundry/Tasks/Constellation Mobile/Constellation Mobile]]"
+dateModified: 2026-12-03T16:24:35.474-08:00
+id: mx88rh57
 ---
 
 # Integrate Claude Code on Mobile (Phase 3)

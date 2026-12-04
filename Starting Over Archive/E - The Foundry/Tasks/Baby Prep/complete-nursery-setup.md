@@ -1,6 +1,6 @@
 ---
 tags:
-  - task
+  - archive-task
   - baby
   - archive/foundry/tasks/baby-prep
 title: Complete Nursery Setup
@@ -10,8 +10,9 @@ due: 2026-02-22
 owner: Shared
 projects:
   - "[[1 Baby Prep - Cyrus]]"
-dateModified: 2026-03-08T23:17:26.912-07:00
+dateModified: 2026-12-03T16:24:37.131-08:00
 completedDate: 2026-03-08
+id: mx88rifc
 ---
 
 # Complete Nursery Setup

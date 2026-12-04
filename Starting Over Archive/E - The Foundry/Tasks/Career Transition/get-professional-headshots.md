@@ -1,6 +1,6 @@
 ---
 tags:
-  - task
+  - archive-task
   - career
   - archive/foundry/tasks/career-transition
 title: Get Professional Headshots
@@ -10,6 +10,8 @@ due: 2026-02-20
 owner: David
 projects:
   - "[[Career Transition 2026]]"
+dateModified: 2026-12-03T16:24:33.474-08:00
+id: mx88rflq
 ---
 
 # Get Professional Headshots

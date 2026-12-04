@@ -1,6 +1,6 @@
 ---
 tags:
-  - task
+  - archive-task
   - baby
   - archive/foundry/tasks/baby-prep
 title: Finalize Birth Plan
@@ -10,8 +10,9 @@ due: 2026-02-22
 owner: Shared
 projects:
   - "[[1 Baby Prep - Cyrus]]"
-dateModified: 2026-03-08T11:50:56.988-07:00
+dateModified: 2026-12-03T16:24:33.387-08:00
 completedDate: 2026-03-08
+id: mx88rfj1
 ---
 
 # Finalize Birth Plan

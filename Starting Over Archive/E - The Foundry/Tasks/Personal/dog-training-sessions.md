@@ -1,6 +1,6 @@
 ---
 tags:
-  - task
+  - archive-task
   - habit
   - pet
   - archive/foundry/tasks/personal
@@ -11,6 +11,8 @@ due: "recurring-weekly"
 owner: David
 projects:
   - "[[3 🐶 River]]"
+dateModified: 2026-12-03T16:24:34.910-08:00
+id: mx88rgpd
 ---
 
 # Dog Training Sessions with River

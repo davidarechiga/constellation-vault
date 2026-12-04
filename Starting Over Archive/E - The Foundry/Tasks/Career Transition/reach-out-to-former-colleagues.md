@@ -1,6 +1,6 @@
 ---
 tags:
-  - task
+  - archive-task
   - career
   - networking
   - archive/foundry/tasks/career-transition
@@ -11,6 +11,8 @@ due: 2026-02-28
 owner: David
 projects:
   - "[[Career Transition 2026]]"
+dateModified: 2026-12-03T16:24:32.797-08:00
+id: mx88rf2y
 ---
 
 # Reach Out to Former Colleagues

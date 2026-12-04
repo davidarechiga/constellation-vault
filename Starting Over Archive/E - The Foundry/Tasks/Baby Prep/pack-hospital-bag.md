@@ -1,6 +1,6 @@
 ---
 tags:
-  - task
+  - archive-task
   - baby
   - archive/foundry/tasks/baby-prep
 title: Pack Hospital Bag
@@ -10,8 +10,9 @@ due: 2026-02-11
 owner: Shared
 projects:
   - "[[1 Baby Prep - Cyrus]]"
-dateModified: 2026-03-08T11:50:23.452-07:00
+dateModified: 2026-12-03T16:24:32.589-08:00
 completedDate: 2026-03-08
+id: mx88rex0
 ---
 
 # Pack Hospital Bag

@@ -1,6 +1,6 @@
 ---
 tags:
-  - task
+  - archive-task
   - career
   - archive/foundry/tasks/career-transition
 title: Create Professional Email
@@ -10,6 +10,8 @@ due: 2026-02-10
 owner: David
 projects:
   - "[[Career Transition 2026]]"
+dateModified: 2026-12-03T16:24:36.299-08:00
+id: mx88rhs8
 ---
 
 # Create Professional Email

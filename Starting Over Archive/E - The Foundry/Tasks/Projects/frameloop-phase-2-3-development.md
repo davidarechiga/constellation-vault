@@ -1,6 +1,6 @@
 ---
 tags:
-  - task
+  - archive-task
   - project
   - frameloop
   - development
@@ -13,6 +13,8 @@ owner: David
 projects:
   - "[[Frameloop]]"
   - "[[pixel glitch creative studio]]"
+dateModified: 2026-12-03T16:24:34.749-08:00
+id: mx88rgky
 ---
 
 # Frameloop - Phase 2-3 Development

@@ -1,6 +1,6 @@
 ---
 tags:
-  - task
+  - archive-task
   - personal
   - archive/foundry/tasks/constellation-mobile
 title: Create Project Documentation
@@ -10,6 +10,8 @@ due: 2026-04-15
 owner: David
 projects:
   - "[[Starting Over Archive/E - The Foundry/Tasks/Constellation Mobile/Constellation Mobile]]"
+dateModified: 2026-12-03T16:24:35.222-08:00
+id: mx88rgy7
 ---
 
 # Create Project Documentation (Phase 5)

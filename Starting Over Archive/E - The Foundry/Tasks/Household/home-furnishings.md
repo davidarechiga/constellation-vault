@@ -1,6 +1,6 @@
 ---
 tags:
-  - task
+  - archive-task
   - household
   - archive/foundry/tasks/household
 title: Home Furnishings & Décor
@@ -9,6 +9,8 @@ priority: low
 owner: David
 projects:
   - "[[5 🏡 Household]]"
+dateModified: 2026-12-03T16:24:35.151-08:00
+id: mx88rgw4
 ---
 
 # Home Furnishings & Décor

@@ -1,6 +1,6 @@
 ---
 tags:
-  - task
+  - archive-task
   - studio
   - archive/foundry/tasks/pixel-glitch
 title: Build Community Presence
@@ -10,6 +10,8 @@ due: 2026-12-31
 owner: David
 projects:
   - "[[pixelglitch creative studio]]"
+dateModified: 2026-12-03T16:24:33.286-08:00
+id: mx88rfgj
 ---
 
 # Build Community Presence
