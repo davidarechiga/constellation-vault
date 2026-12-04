@@ -15,7 +15,7 @@
 		{"id":"n16","type":"text","x":474,"y":244,"width":380,"height":44,"text":"Prices, tourists, surf season, occupancy, foreign ownership, rent, commissions"},
 		{"id":"n17","type":"file","x":474,"y":298,"width":380,"height":80,"file":"Efforts/On/BCC Fall 2026/Intro To Business/Boccas Del Toro Surfing Hostel Presentation/bocas_surf_hostel_location_research.md","color":"6"},
 		{"id":"n18","type":"text","x":474,"y":384,"width":380,"height":44,"text":"Area comparison, surf breaks, competitors, scuba, property, ranking, gaps"},
-		{"id":"n19","type":"file","x":474,"y":438,"width":380,"height":80,"file":"Efforts/On/BCC Fall 2026/Intro To Business/Bocas Surf Hostel - Carenero Research.md","color":"6"},
+		{"id":"n19","type":"file","x":474,"y":438,"width":380,"height":80,"file":"Efforts/On/BCC Fall 2026/Intro To Business/Boccas Del Toro Surfing Hostel Presentation/Bocas Surf Hostel - Carenero Research.md","color":"6"},
 		{"id":"n20","type":"text","x":474,"y":524,"width":380,"height":44,"text":"Walk and boat times to breaks; Carenero properties for sale"},
 		{"id":"g2","type":"group","x":912,"y":140,"width":416,"height":446,"label":"Carenero property listings","color":"5"},
 		{"id":"n21","type":"link","x":930,"y":158,"width":380,"height":80,"url":"https://www.encuentra24.com/panama-en/real-estate-for-sale-business/for-sale-b-amp-b-hotel-concession-on-isla-carenero-bocas-del-toro-6/32097415","color":"5"},

@@ -1,0 +1,3 @@
+---
+Aliases: [ "#random-thought" ]
+---
