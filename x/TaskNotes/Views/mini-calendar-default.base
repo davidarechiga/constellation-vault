@@ -4,7 +4,7 @@
 filters:
   and:
     - file.hasTag("task")
-    - file.inFolder("A - The Observatory/Documentation/Templates") != true
+    - file.inFolder("Starting Over Archive") != true
 
 formulas:
   priorityWeight: if(priority=="none",0,if(priority=="low",1,if(priority=="normal",2,if(priority=="high",3,-1))))

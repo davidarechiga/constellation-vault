@@ -2,6 +2,11 @@
 
 > Shared log for every AI agent working in this vault. Newest entry on top. Format and rules: `x/AGENTS.md`.
 
+### 2026-12-03 · Claude Code (TaskNotes cleanup)
+- Did: Found why Dave's phone task app showed 27 stale Feb 2026 tasks: TaskNotes identifies tasks by the `task` tag, and the pre-reset tasks in `Starting Over Archive/` (E - The Foundry/Tasks, ~55 notes) still carry it. The views also filtered on the old `A - The Observatory/...` template path. Changed that filter to exclude `Starting Over Archive` in all `x/TaskNotes/Views/*.base`.
+- Decided: Fixed at the view level (reversible, no archive notes touched). The live Tasks folder (`x/TaskNotes/Tasks`) doesn't exist yet and is empty; no tasks seeded yet.
+- Open / needs Dave: Check whether the phone app respects the views. If it still shows the old tasks, the fix is the TaskNotes plugin's excluded-folders setting (`.obsidian`, so Dave's call) or retagging archived tasks. Then seed real tasks from [[Priorities]] and [[Catch Up Plan]].
+
 ### 2026-11-27 · Claude Code (Journal folder and template)
 - Did: Added `Calendar/Journal/` (with folder note `Journal.md`) and `x/Templates/Journal Entry Template.md`. Entries are named `YYYY-MM-DD Journal`. The template has feeling, on my mind, what happened, gratitude and one thing for tomorrow.
 - Decided: Lives under Calendar since entries are date-based. Kept it light and left the Daily Note's Journal section alone for quick notes.
