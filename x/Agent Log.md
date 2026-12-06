@@ -2,6 +2,11 @@
 
 > Shared log for every AI agent working in this vault. Newest entry on top. Format and rules: `x/AGENTS.md`.
 
+### 2026-12-06 · Claude Code (Mystery Boxes captured)
+- Did: Added [[Mystery Boxes]] to Efforts/Simmering (Facebook Marketplace mystery boxes of household and hobby items) and linked it from [[Simmering]].
+- Decided: No new inventory database. [[Minimize Inventory]] already is the item list; "sell" tags are the pool for boxes. Kept it in Simmering, behind school catch-up and the album release.
+- Open / needs Dave: Which room to tag first in Minimize Inventory when there's room.
+
 ### 2026-12-03 · Claude Code (TaskNotes cleanup)
 - Update: Views didn't hide the old tasks on the phone app, so retagged 60 archived notes in frontmatter: `task` -> `archive-task` (two body examples left alone). The phone app had also been adding `id`/`dateModified` to those notes; committed with them. `tag:#archive-task` finds them. Live tasks still empty.
 - Did: Found why Dave's phone task app showed 27 stale Feb 2026 tasks: TaskNotes identifies tasks by the `task` tag, and the pre-reset tasks in `Starting Over Archive/` (E - The Foundry/Tasks, ~55 notes) still carry it. The views also filtered on the old `A - The Observatory/...` template path. Changed that filter to exclude `Starting Over Archive` in all `x/TaskNotes/Views/*.base`.
