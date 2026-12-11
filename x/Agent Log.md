@@ -2,6 +2,11 @@
 
 > Shared log for every AI agent working in this vault. Newest entry on top. Format and rules: `x/AGENTS.md`.
 
+### 2026-12-10 · Claude Code (Couples therapy notes)
+- Did: Copied the Dec 9 couples therapy session from Wispr Flow (summary, not transcript) into `Efforts/Ongoing/Being A Better Husband/Couples Therapy/` as `2026-12-09 Acceptance vs Change and Dropping the Frustration Homework`, plus a folder note.
+- Decided: One note per session, titled date + summary of the session. Dave chose this location. Note: `Camille.md` says couples therapy stays archived/private; this folder now holds it, so that line is out of date.
+- Open / needs Dave: Move the Dec 30 session to 10 on the shared calendar (from the session's next steps).
+
 ### 2026-12-03 · Claude Code (TaskNotes cleanup)
 - Update: Views didn't hide the old tasks on the phone app, so retagged 60 archived notes in frontmatter: `task` -> `archive-task` (two body examples left alone). The phone app had also been adding `id`/`dateModified` to those notes; committed with them. `tag:#archive-task` finds them. Live tasks still empty.
 - Did: Found why Dave's phone task app showed 27 stale Feb 2026 tasks: TaskNotes identifies tasks by the `task` tag, and the pre-reset tasks in `Starting Over Archive/` (E - The Foundry/Tasks, ~55 notes) still carry it. The views also filtered on the old `A - The Observatory/...` template path. Changed that filter to exclude `Starting Over Archive` in all `x/TaskNotes/Views/*.base`.
