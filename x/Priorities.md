@@ -1,6 +1,6 @@
 ---
 type: priorities
-updated: 2026-11-02
+updated: 2026-12-12
 ---
 
 # Priorities
@@ -11,13 +11,13 @@ updated: 2026-11-02
 
 ## Right now (this week)
 
-1. **Catch up in school** Dave is *not* caught up (Nov 2). A couple of items from the Oct 19 [[Catch Up Plan]] are done; the rest are still open: BUS 10 Module 2 & 3 practice quizzes, Exam #1, the Hondo case analysis + 2 peer replies, and SMM "Intro to SMM and Twitter" (was due Oct 26). BUS 10 meets live on Zoom **Mon/Wed 6:30–7:45pm** (log attendance in Zoom chat). Make progress before each class.
+1. ~~**Catch up in school**~~ **Closed Dec 12, 2026.** Fall 2026 is over. Dave didn't pass (his first and only fail). Nothing left to catch up on; the [[Catch Up Plan]] is retired. What school looks like next is still open (see the Agent Log).
 2. **Family baseline** Present with Cyrus and Camille; household cards held. This is the floor, not a project.
 3. **Health & fitness**
 
 ## This term (Fall 2026)
 
-- Finish BCC Fall 2026 with passing grades: [[Intro To Business]] (BUS 10) and [[Social Media Marketing]]
+- ~~Finish BCC Fall 2026 with passing grades: [[Intro To Business]] (BUS 10) and [[Social Media Marketing]]~~ Closed Dec 12, 2026.
 - **Reach 180 lbs** by end of 2026
 - **In bed by 11pm** every night. Agents: if Dave is working with you after 10:30pm, remind him once.
 

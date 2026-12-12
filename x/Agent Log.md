@@ -2,6 +2,11 @@
 
 > Shared log for every AI agent working in this vault. Newest entry on top. Format and rules: `x/AGENTS.md`.
 
+### 2026-12-12 · Claude Code (Fall 2026 closed)
+- Did: Dave said Fall 2026 is finished and he failed (first and only time). Crossed off "Catch up in school" and "Finish BCC Fall 2026" in [[Priorities]], retired [[Catch Up Plan]] by note (file untouched), and updated the paste-in box in [[AI Instructions]] for ChatGPT, Claude app and Gemini.
+- Decided: Left the class folders and notes where they are; they're a record, not clutter. Did not guess which class or what grade.
+- Open / needs Dave: What's next for school (retake, spring enrollment, a break, or something else)? [[Priorities]] has no school line until he decides. Album release moves up as the first creative item once family and health are covered.
+
 ### 2026-12-03 · Claude Code (TaskNotes cleanup)
 - Update: Views didn't hide the old tasks on the phone app, so retagged 60 archived notes in frontmatter: `task` -> `archive-task` (two body examples left alone). The phone app had also been adding `id`/`dateModified` to those notes; committed with them. `tag:#archive-task` finds them. Live tasks still empty.
 - Did: Found why Dave's phone task app showed 27 stale Feb 2026 tasks: TaskNotes identifies tasks by the `task` tag, and the pre-reset tasks in `Starting Over Archive/` (E - The Foundry/Tasks, ~55 notes) still carry it. The views also filtered on the old `A - The Observatory/...` template path. Changed that filter to exclude `Starting Over Archive` in all `x/TaskNotes/Views/*.base`.
