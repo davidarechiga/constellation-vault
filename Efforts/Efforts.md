@@ -1,10 +1,10 @@
 # Efforts
 
-Active work, sorted by how hot it is. Updated Nov 7, 2026.
+Active work, sorted by how hot it is. Updated Dec 12, 2026.
 
 ## [[On]]
 Getting real time right now.
-- [[BCC Fall 2026]]: finish the term with passing grades in [[Intro To Business]] (BUS 10) and [[Social Media Marketing]]. Catch-up: [[Catch Up Plan]].
+- (none right now). Fall 2026 classes are archived: [[2026 BCC Fall Semester]].
 
 ## [[Ongoing]]
 No end date; part of everyday life.

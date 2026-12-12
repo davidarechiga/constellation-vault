@@ -2,4 +2,4 @@
 
 Efforts getting real time right now. Back to [[Efforts]].
 
-- [[BCC Fall 2026]]: [[Intro To Business]], [[Social Media Marketing]], [[Catch Up Plan]]
+- (none right now). Fall 2026 classes were archived Dec 12, 2026: [[2026 BCC Fall Semester]].
