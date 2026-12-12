@@ -2,6 +2,11 @@
 
 > Shared log for every AI agent working in this vault. Newest entry on top. Format and rules: `x/AGENTS.md`.
 
+### 2026-12-12 · Claude Code (Marathon guide, Symbiosis update)
+- Did: Updated the Marathon guide Artifact (v3, same link) for Symbiosis and Expedition: a new Expedition section, Faction Loadouts replacing Sponsored Kits, Bishop's real kit, Heat changes, Perimeter rebuild, Cradle rework, and a first-week plan that starts with Expedition. Sources were Shattered Vault, Tau Ceti GG, TheSixthAxis, Gamerfuzion and a fan Expedition wiki.
+- Decided: Where sources disagree (Challenge Run unlock, Crew Up code, rarity damage scope) the page says so under Caveats. Bungie's own 1.3.0 page was not read.
+- Open / needs Dave: Free Open Play Week ends Tue Dec 15. Marathon is still on the Not now list, so school catch-up comes first. The scratchpad copy of the page was cleared between sessions, so the live Artifact is the only copy.
+
 ### 2026-12-02 · Claude Code (Marathon field guide)
 - Did: Built a Marathon field guide as a private Artifact (https://claude.ai/artifact/3WsXUrQXi5qj94r9n33aPQ) with the design-taste and three.js skills: a live 3D Runner Shell viewer, the run loop, the six shells, the zones and first-run habits. No vault notes were created. Rebuilt (v2) from the Dec 2, 2026 beginner guide Dave pasted, which replaced my launch-week research.
 - Decided: Dave's pasted guide is the source of truth. Its caveats (Symbiosis not live yet, Duos queue, Outpost unlock level) are on the page. Skipped the taste skill's full gate scripts because this is a one-off page, not a client site.
