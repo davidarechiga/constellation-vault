@@ -1,0 +1,50 @@
+{
+  "id": "default-kanban",
+  "slug": "kanban",
+  "schemaVersion": 2,
+  "name": "Kanban",
+  "displayOrder": 5,
+  "hidden": false,
+  "defaultTags": [],
+  "defaultDueDateType": "none",
+  "defaultScheduledDateType": "none",
+  "defaultStartDateType": "none",
+  "useDailyNoteAsDefault": false,
+  "widgetUsesGrouping": true,
+  "useGlobalDisplaySettings": true,
+  "defaultListVersion": 2,
+  "defaultContexts": [],
+  "defaultProjects": [],
+  "inheritStorageSettings": true,
+  "defaultAdditionalProperties": {},
+  "quickFilterGroups": [],
+  "sections": [
+    {
+      "id": "primary",
+      "kind": "taskQuery",
+      "query": {
+        "filterGroups": [],
+        "filterGroupsMatchMode": "all"
+      },
+      "sortCriteria": [
+        {
+          "field": "priority",
+          "ascending": false
+        }
+      ],
+      "groupBy": "status",
+      "kanbanMode": true,
+      "showAllKanbanColumns": false,
+      "columnOrder": [
+        "TODO",
+        "PLANNED",
+        "INPROGRESS",
+        "ONHOLD",
+        "DONE",
+        "CANCELLED"
+      ]
+    }
+  ],
+  "icon": "board",
+  "color": 4285694169
+}

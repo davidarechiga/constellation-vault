@@ -1,0 +1,66 @@
+{
+  "$schema": "../settings.schema.json",
+  "schemaVersion": 1,
+  "compatVersion": 1,
+  "updatedAt": "2026-12-04T00:25:12.205046Z",
+  "clientId": "f38aa9a9-4514-476c-bc23-39e248ef34ea",
+  "appearance": {
+    "kanban_column_width": "normal",
+    "ui_scale_factor": 1.0
+  },
+  "calendarEvents": {
+    "calendarMonthGridTaskPreviews": false,
+    "defaultEventCalendarId": "",
+    "defaultEventMapsApp": "",
+    "enabledCalendarIds": "{\"BE133B4E-605E-408A-9678-159E75064C41\":true,\"49F90117-442E-4557-93F3-7C7E4B1B7CC2\":true,\"01DD8642-A09C-47E0-8FEB-22F9E0152279\":true,\"454692E1-199B-4FF5-8429-ACF725A62ED9\":true,\"C996C5FA-1BE1-456D-869A-FB1661A5A060\":true,\"81391C2C-C60A-4ABC-A3FF-0EF7B1E94D57\":true,\"2B273920-60B6-48A3-804F-95FAC0631C70\":true,\"DC9A4EB8-E280-45F5-B75B-BF99AF8FC5C6\":true,\"F03E48C7-38E4-4DD5-A5EB-D772BBD37DFD\":true,\"047E26FA-5E2E-4AAC-94DF-50229A95CA31\":true,\"7C37645A-2E62-41BD-9DF1-B776AFE9ACE4\":true,\"2BF53062-098F-4598-B349-A336E2B24E1F\":true,\"EC5130CF-5EE6-41EB-A9B2-B1529415B936\":true,\"52639504-CF11-4E52-89F3-96E1C1EC01E4\":true,\"43ADD413-E88B-4639-B538-2640B0E3B486\":true,\"7F9FD10F-35E1-47C3-A877-45E176AB783A\":true,\"09E9AD9C-5DD8-4C07-86DC-D825690F39E1\":true,\"A1F4191B-8916-4ED1-834F-8131B4D3AAB6\":true,\"44725AC0-F160-4DCB-ACAB-C75F9BEDCF72\":true,\"C4B0E603-B2F5-4845-9138-C0CFF24B2ECC\":true,\"DB59AC83-017A-4F67-90E3-340B99532FBD\":true}",
+    "event_section_connect_prompt_declined": false
+  },
+  "calendarFilters": {
+    "calendar_allday_height_desktop": 48,
+    "calendar_allday_height_mobile": 48,
+    "calendar_allday_tasks_collapsed": false,
+    "calendar_seen_calendar_ids": "[]",
+    "calendar_selected_list_ids": "[]",
+    "calendar_snap_position": "fullMonth",
+    "calendar_visible_calendar_ids": "[]"
+  },
+  "dockMenuBar": {
+    "taskforge.mac.menu_bar_list_id": "default-today",
+    "taskforge.mac.show_in_dock": true,
+    "taskforge.mac.show_in_menu_bar": false,
+    "taskforge.mac.show_menu_bar_badge": true
+  },
+  "exclusions": {
+    "meeting_note_calendar_ids": [],
+    "vault_folder_name": null
+  },
+  "general": {
+    "desktop_updates_acknowledged_build": null,
+    "desktop_updates_automatic": true,
+    "desktop_updates_channel": null,
+    "desktop_updates_last_check": null,
+    "dismissed_warnings": {},
+    "haptic_feedback_enabled": true,
+    "show_space_counts_in_sidebar": true,
+    "taskforge.desktop.close_to_tray_enabled": false,
+    "taskforge.desktop.run_at_startup": false
+  },
+  "notifications": {
+    "calendar_event_notifications_enabled": false,
+    "notifications_enabled": false
+  },
+  "taskNotes": {
+    "task_notes_plugin_settings_path": null
+  },
+  "userNotifications": {
+    "forceQueuedEducationIds": [],
+    "lastSeenAppVersion": "3.1.2",
+    "lastSeenBuildNumber": "354",
+    "pendingWhatsMoved3_0Sheet": false,
+    "seenFirstTimeScreens": [
+      "dock_intro"
+    ],
+    "shownAnnouncementGroups": [],
+    "shownAnnouncements": []
+  }
+}

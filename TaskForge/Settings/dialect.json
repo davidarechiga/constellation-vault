@@ -1,0 +1,254 @@
+{
+  "app_version": "3.0.0",
+  "archive": {
+    "archive_same_file_section_header": "## Archived",
+    "archive_to_same_file": false,
+    "from_section_prefix": "## From:",
+    "inline_archive_file": "TaskForge-Archive.md",
+    "tasknotes_archive_folder": "x/TaskNotes/Archive"
+  },
+  "completion": {
+    "complete_parent_with_last_subtask": true
+  },
+  "conventions": {
+    "additional_properties": {
+      "frontmatter_rule": "any unrecognized YAML key on a TaskNotes file round-trips verbatim",
+      "inline_syntax": "[key:: value] or (key:: value) on the task line",
+      "key_pattern": "a letter, number or emoji, then letters, marks, numbers, emoji, _, - and spaces, not ending in a space or -, with at least one letter or emoji",
+      "preserve_unknown": true
+    },
+    "context_prefix": "@",
+    "hierarchical_tag_separator": "/",
+    "project_prefix": "+",
+    "reminder_tag_pattern": "#remind-((at|before|after)-(due|scheduled|start)(-<N><unit>)?|on-<YYYY>-<MM>-<DD>)(-<HH>-<MM>)?",
+    "tag_prefix": "#",
+    "wikilink_project_example": "+[[Project Name]]"
+  },
+  "daily_note": {
+    "daily_note_folder": "Calendar/Daily",
+    "template_path": "x/Templates/Daily Note Template",
+    "templater_enabled": true
+  },
+  "date_time": {
+    "dataview_time_fields_always_24h": true,
+    "date_format": "YYYY-MM-DD",
+    "inline_time_format": "12h"
+  },
+  "dialect_version": 1,
+  "evaluation": {
+    "daily_note_format": "YYYY-MM-DD",
+    "infer_tags_from_frontmatter": false,
+    "overdue_on_due_date": false,
+    "use_filename_as_scheduled_date": false
+  },
+  "event_note": {
+    "field_names": {
+      "attendees": "attendees",
+      "event": "event",
+      "event_date": "event_date",
+      "event_series": "event_series"
+    },
+    "format": "[Meetings/]YYYY-MM-DD {{title}}"
+  },
+  "exclusions": {
+    "content_strings": [],
+    "filename_patterns": [],
+    "folders": []
+  },
+  "generated_at": "2026-12-04T00:24:34Z",
+  "global_required_tags": [],
+  "hidden_statuses": [],
+  "inline": {
+    "closed_statuses": [
+      "done",
+      "cancelled"
+    ],
+    "dataview_fields": {
+      "cancelled": "cancelled",
+      "completed": "completion",
+      "created": "created",
+      "depends_on": "dependsOn",
+      "due": "due",
+      "duration": "duration",
+      "on_completion": "onCompletion",
+      "priority": "priority",
+      "recurrence": "repeat",
+      "scheduled": "scheduled",
+      "start": "start",
+      "user_task_id": "id"
+    },
+    "duration_field_write_format": "integer-minutes",
+    "fixed_keys_not_renameable": {
+      "due_at_time": "dueAtTime",
+      "project": "project",
+      "recurrence_limit": "recurrenceLimit",
+      "scheduled_at_time": "scheduledTime",
+      "start_at_time": "startTime"
+    },
+    "format": "emoji",
+    "on_completion_values": [
+      "delete",
+      "archive"
+    ],
+    "priority_values": [
+      "highest",
+      "high",
+      "medium",
+      "low",
+      "lowest"
+    ],
+    "status_names": {
+      "blocked": "Blocked",
+      "cancelled": "Cancelled",
+      "deferred": "Deferred",
+      "done": "Done",
+      "in_progress": "In Progress",
+      "on_hold": "On Hold",
+      "planned": "Planned",
+      "ready": "Ready",
+      "someday": "Someday",
+      "todo": "Todo"
+    },
+    "status_symbols": {
+      "blocked": "#",
+      "cancelled": "-",
+      "deferred": "~",
+      "done": "x",
+      "in_progress": "/",
+      "on_hold": "!",
+      "planned": ">",
+      "ready": "*",
+      "someday": "?",
+      "todo": " "
+    },
+    "time_field_write_format": "24h-always",
+    "write_format": "emoji"
+  },
+  "new_task_defaults": {
+    "include_created_date_on_new_tasks": true,
+    "inline_file": "TaskForge.md",
+    "inline_header": null,
+    "stamp_task_ids": true,
+    "tasknotes_filename_format": "title",
+    "tasknotes_folder": "x/TaskNotes/Tasks",
+    "use_daily_note": false,
+    "use_task_notes_as_default": true
+  },
+  "recurrence": {
+    "recurrence_on_next_line": false,
+    "remove_scheduled_date_on_recurrence": false
+  },
+  "recurrence_limit_extension": {
+    "dataview_key": "recurrenceLimit",
+    "emoji_key": "🔢",
+    "forms": [
+      "N — bare count limit",
+      "N/M — series position/total (auto-managed)",
+      "YYYY-MM-DD — until date"
+    ]
+  },
+  "settings_subset_hash": "e037b2d5a914c96a93171352a1a6cdabe55defa45a5018499e51e47c57faf1b2",
+  "tasknotes": {
+    "archive_folder": "x/TaskNotes/Archive",
+    "body_template": "",
+    "custom_filename_template": "{{title}}",
+    "enabled": true,
+    "field_names": {
+      "cancelled": "cancelledDate",
+      "complete_instances": "complete_instances",
+      "completed": "completedDate",
+      "contexts": "contexts",
+      "created": "dateCreated",
+      "depends_on": "blockedBy",
+      "description": "__body__",
+      "due": "due",
+      "duration": "duration",
+      "modified": "dateModified",
+      "on_completion": "onCompletion",
+      "parent": "parent",
+      "priority": "priority",
+      "projects": "projects",
+      "recurrence": "recurrence",
+      "recurrence_anchor": "recurrence_anchor",
+      "reminders": "reminders",
+      "scheduled": "scheduled",
+      "skipped_instances": "skipped_instances",
+      "start": "start",
+      "status": "status",
+      "tags": "tags",
+      "title": "title",
+      "user_task_id": "id"
+    },
+    "filename_format": "title",
+    "folder": "x/TaskNotes/Tasks",
+    "identification": {
+      "method": "tag",
+      "property_name": null,
+      "property_value": null,
+      "tag": "task"
+    },
+    "maintain_due_date_offset": false,
+    "parent_encoding": "projectsLink",
+    "parse_body_inline_tasks": false,
+    "priority_write_values": {
+      "high": [
+        "high"
+      ],
+      "highest": [
+        "highest"
+      ],
+      "low": [
+        "low"
+      ],
+      "lowest": [
+        "lowest"
+      ],
+      "medium": [
+        "normal",
+        "medium",
+        "med",
+        "moderate",
+        "3"
+      ],
+      "none": [
+        "none"
+      ]
+    },
+    "recurrence_format": "rrule",
+    "status_write_values": {
+      "blocked": [
+        "blocked"
+      ],
+      "cancelled": [
+        "cancelled"
+      ],
+      "deferred": [
+        "deferred"
+      ],
+      "done": [
+        "done"
+      ],
+      "in_progress": [
+        "in-progress"
+      ],
+      "on_hold": [
+        "on-hold"
+      ],
+      "planned": [
+        "planned"
+      ],
+      "ready": [
+        "ready"
+      ],
+      "someday": [
+        "someday"
+      ],
+      "todo": [
+        "open"
+      ]
+    },
+    "store_title_in_filename": true,
+    "use_body_template": false
+  },
+  "wikilink_resolution": "shortest_path"
+}

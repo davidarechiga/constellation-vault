@@ -1,0 +1,164 @@
+{
+  "id": "default-inbox",
+  "slug": "inbox",
+  "schemaVersion": 2,
+  "name": "Inbox",
+  "displayOrder": 1,
+  "hidden": false,
+  "defaultTags": [],
+  "defaultDueDateType": "none",
+  "defaultScheduledDateType": "none",
+  "defaultStartDateType": "none",
+  "useDailyNoteAsDefault": false,
+  "widgetUsesGrouping": true,
+  "useGlobalDisplaySettings": true,
+  "defaultListVersion": 2,
+  "defaultContexts": [],
+  "defaultProjects": [],
+  "inheritStorageSettings": true,
+  "defaultAdditionalProperties": {},
+  "quickFilterGroups": [
+    {
+      "id": "default-inbox-has-tags",
+      "name": "Has tags",
+      "colorIndex": 1,
+      "filterGroup": {
+        "id": "default-inbox-g3",
+        "conditions": [
+          {
+            "id": "default-inbox-c6",
+            "type": "tag",
+            "operator": "is_not_null",
+            "useInCalendarView": true,
+            "useInDistributionView": true
+          }
+        ],
+        "matchMode": "all"
+      }
+    },
+    {
+      "id": "default-inbox-no-tags",
+      "name": "No tags",
+      "colorIndex": 9,
+      "filterGroup": {
+        "id": "default-inbox-g4",
+        "conditions": [
+          {
+            "id": "default-inbox-c7",
+            "type": "tag",
+            "operator": "is_null",
+            "useInCalendarView": true,
+            "useInDistributionView": true
+          }
+        ],
+        "matchMode": "all"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "primary",
+      "kind": "taskQuery",
+      "query": {
+        "filterGroups": [
+          {
+            "id": "default-inbox-g1",
+            "conditions": [
+              {
+                "id": "default-inbox-c1",
+                "type": "status",
+                "operator": "not_equals",
+                "value": "TaskStatus.done",
+                "useInCalendarView": true,
+                "useInDistributionView": false
+              },
+              {
+                "id": "default-inbox-c2",
+                "type": "status",
+                "operator": "not_equals",
+                "value": "TaskStatus.cancelled",
+                "useInCalendarView": true,
+                "useInDistributionView": false
+              }
+            ],
+            "matchMode": "all"
+          },
+          {
+            "id": "default-inbox-g2",
+            "conditions": [
+              {
+                "id": "default-inbox-c3",
+                "type": "due_date",
+                "operator": "is_null",
+                "useInCalendarView": true,
+                "useInDistributionView": false
+              },
+              {
+                "id": "default-inbox-c4",
+                "type": "scheduled_date",
+                "operator": "is_null",
+                "useInCalendarView": true,
+                "useInDistributionView": false
+              },
+              {
+                "id": "default-inbox-c5",
+                "type": "start_date",
+                "operator": "is_null",
+                "useInCalendarView": true,
+                "useInDistributionView": false
+              }
+            ],
+            "matchMode": "all"
+          }
+        ],
+        "filterGroupsMatchMode": "all"
+      },
+      "sortCriteria": [
+        {
+          "field": "dateCreated",
+          "ascending": false
+        },
+        {
+          "field": "alphabetical",
+          "ascending": true
+        }
+      ],
+      "groupBy": "none",
+      "kanbanMode": false,
+      "showAllKanbanColumns": false
+    },
+    {
+      "id": "default-inbox-invitations",
+      "kind": "eventQuery",
+      "query": {
+        "filterGroups": [
+          {
+            "id": "default-inbox-g5",
+            "conditions": [
+              {
+                "id": "default-inbox-c8",
+                "type": "event_rsvp_status",
+                "operator": "equals",
+                "value": "AttendeeStatus.needsAction",
+                "useInCalendarView": true,
+                "useInDistributionView": true
+              },
+              {
+                "id": "default-inbox-c9",
+                "type": "event_happens_date",
+                "operator": "in_next_days",
+                "days": 30,
+                "useInCalendarView": true,
+                "useInDistributionView": true
+              }
+            ],
+            "matchMode": "all"
+          }
+        ],
+        "filterGroupsMatchMode": "all"
+      }
+    }
+  ],
+  "icon": "inbox",
+  "color": 4283142345
+}

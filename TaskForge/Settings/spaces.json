@@ -1,0 +1,687 @@
+{
+  "app_version": "3.0.0",
+  "generated_at": "2026-12-04T00:24:31Z",
+  "schema_version": 1,
+  "spaces": [
+    {
+      "add_recipe": {
+        "defaults": {
+          "contexts": [],
+          "projects": [],
+          "tags": []
+        },
+        "target": {
+          "folder": "x/TaskNotes/Tasks",
+          "kind": "tasknotes"
+        }
+      },
+      "definition": {
+        "color": 4292131657,
+        "filterGroups": [
+          {
+            "conditions": [
+              {
+                "days": null,
+                "id": "default-today-c1",
+                "operator": "today",
+                "propertyName": null,
+                "type": "due_date",
+                "useInCalendarView": true,
+                "useInDistributionView": false,
+                "value": null
+              },
+              {
+                "days": null,
+                "id": "default-today-c2",
+                "operator": "before_today",
+                "propertyName": null,
+                "type": "due_date",
+                "useInCalendarView": true,
+                "useInDistributionView": false,
+                "value": null
+              },
+              {
+                "days": null,
+                "id": "default-today-c3",
+                "operator": "today",
+                "propertyName": null,
+                "type": "scheduled_date",
+                "useInCalendarView": true,
+                "useInDistributionView": false,
+                "value": null
+              },
+              {
+                "days": null,
+                "id": "default-today-c4",
+                "operator": "before_today",
+                "propertyName": null,
+                "type": "scheduled_date",
+                "useInCalendarView": true,
+                "useInDistributionView": false,
+                "value": null
+              },
+              {
+                "days": null,
+                "id": "default-today-c5",
+                "operator": "today",
+                "propertyName": null,
+                "type": "start_date",
+                "useInCalendarView": true,
+                "useInDistributionView": false,
+                "value": null
+              },
+              {
+                "days": null,
+                "id": "default-today-c6",
+                "operator": "before_today",
+                "propertyName": null,
+                "type": "start_date",
+                "useInCalendarView": true,
+                "useInDistributionView": false,
+                "value": null
+              }
+            ],
+            "id": "default-today-g1",
+            "matchMode": "any"
+          },
+          {
+            "conditions": [
+              {
+                "days": null,
+                "id": "default-today-c7",
+                "operator": "not_equals",
+                "propertyName": null,
+                "type": "status",
+                "useInCalendarView": true,
+                "useInDistributionView": false,
+                "value": "TaskStatus.done"
+              },
+              {
+                "days": null,
+                "id": "default-today-c8",
+                "operator": "not_equals",
+                "propertyName": null,
+                "type": "status",
+                "useInCalendarView": true,
+                "useInDistributionView": false,
+                "value": "TaskStatus.cancelled"
+              }
+            ],
+            "id": "default-today-g2",
+            "matchMode": "all"
+          }
+        ],
+        "filterGroupsMatchMode": "all",
+        "has_grouping": true,
+        "has_quick_filters": true,
+        "icon": "today",
+        "sections": [
+          {
+            "id": "default-today-schedule",
+            "kind": "eventQuery",
+            "query": {
+              "filterGroups": [
+                {
+                  "conditions": [
+                    {
+                      "days": null,
+                      "id": "default-today-c12",
+                      "operator": "today",
+                      "propertyName": null,
+                      "type": "event_happens_date",
+                      "useInCalendarView": true,
+                      "useInDistributionView": true,
+                      "value": null
+                    },
+                    {
+                      "days": null,
+                      "id": "default-today-c13",
+                      "operator": "not_equals",
+                      "propertyName": null,
+                      "type": "event_rsvp_status",
+                      "useInCalendarView": true,
+                      "useInDistributionView": true,
+                      "value": "AttendeeStatus.declined"
+                    }
+                  ],
+                  "id": "default-today-g5",
+                  "matchMode": "all"
+                }
+              ],
+              "filterGroupsMatchMode": "all"
+            }
+          },
+          {
+            "id": "default-today-notes",
+            "kind": "noteQuery",
+            "query": {
+              "filterGroups": [
+                {
+                  "conditions": [
+                    {
+                      "days": null,
+                      "id": "default-today-c14",
+                      "operator": "today",
+                      "propertyName": null,
+                      "type": "note_modified_date",
+                      "useInCalendarView": true,
+                      "useInDistributionView": true,
+                      "value": null
+                    },
+                    {
+                      "days": null,
+                      "id": "default-today-c15",
+                      "operator": "is_not_tasknote_file",
+                      "propertyName": null,
+                      "type": "note_is_tasknote",
+                      "useInCalendarView": true,
+                      "useInDistributionView": true,
+                      "value": null
+                    }
+                  ],
+                  "id": "default-today-g6",
+                  "matchMode": "all"
+                }
+              ],
+              "filterGroupsMatchMode": "all"
+            },
+            "sort": {
+              "ascending": false,
+              "field": "modified"
+            }
+          }
+        ],
+        "sortCriteria": [
+          {
+            "ascending": true,
+            "field": "dueDate"
+          },
+          {
+            "ascending": false,
+            "field": "priority"
+          },
+          {
+            "ascending": true,
+            "field": "alphabetical"
+          }
+        ]
+      },
+      "display_name": "Today",
+      "display_order": 0,
+      "hidden": false,
+      "id": "today",
+      "is_default": false,
+      "name": "Today"
+    },
+    {
+      "add_recipe": {
+        "defaults": {
+          "contexts": [],
+          "projects": [],
+          "tags": []
+        },
+        "target": {
+          "folder": "x/TaskNotes/Tasks",
+          "kind": "tasknotes"
+        }
+      },
+      "definition": {
+        "color": 4283142345,
+        "filterGroups": [
+          {
+            "conditions": [
+              {
+                "days": null,
+                "id": "default-inbox-c1",
+                "operator": "not_equals",
+                "propertyName": null,
+                "type": "status",
+                "useInCalendarView": true,
+                "useInDistributionView": false,
+                "value": "TaskStatus.done"
+              },
+              {
+                "days": null,
+                "id": "default-inbox-c2",
+                "operator": "not_equals",
+                "propertyName": null,
+                "type": "status",
+                "useInCalendarView": true,
+                "useInDistributionView": false,
+                "value": "TaskStatus.cancelled"
+              }
+            ],
+            "id": "default-inbox-g1",
+            "matchMode": "all"
+          },
+          {
+            "conditions": [
+              {
+                "days": null,
+                "id": "default-inbox-c3",
+                "operator": "is_null",
+                "propertyName": null,
+                "type": "due_date",
+                "useInCalendarView": true,
+                "useInDistributionView": false,
+                "value": null
+              },
+              {
+                "days": null,
+                "id": "default-inbox-c4",
+                "operator": "is_null",
+                "propertyName": null,
+                "type": "scheduled_date",
+                "useInCalendarView": true,
+                "useInDistributionView": false,
+                "value": null
+              },
+              {
+                "days": null,
+                "id": "default-inbox-c5",
+                "operator": "is_null",
+                "propertyName": null,
+                "type": "start_date",
+                "useInCalendarView": true,
+                "useInDistributionView": false,
+                "value": null
+              }
+            ],
+            "id": "default-inbox-g2",
+            "matchMode": "all"
+          }
+        ],
+        "filterGroupsMatchMode": "all",
+        "has_quick_filters": true,
+        "icon": "inbox",
+        "sections": [
+          {
+            "id": "default-inbox-invitations",
+            "kind": "eventQuery",
+            "query": {
+              "filterGroups": [
+                {
+                  "conditions": [
+                    {
+                      "days": null,
+                      "id": "default-inbox-c8",
+                      "operator": "equals",
+                      "propertyName": null,
+                      "type": "event_rsvp_status",
+                      "useInCalendarView": true,
+                      "useInDistributionView": true,
+                      "value": "AttendeeStatus.needsAction"
+                    },
+                    {
+                      "days": 30,
+                      "id": "default-inbox-c9",
+                      "operator": "in_next_days",
+                      "propertyName": null,
+                      "type": "event_happens_date",
+                      "useInCalendarView": true,
+                      "useInDistributionView": true,
+                      "value": null
+                    }
+                  ],
+                  "id": "default-inbox-g5",
+                  "matchMode": "all"
+                }
+              ],
+              "filterGroupsMatchMode": "all"
+            }
+          }
+        ],
+        "sortCriteria": [
+          {
+            "ascending": false,
+            "field": "dateCreated"
+          },
+          {
+            "ascending": true,
+            "field": "alphabetical"
+          }
+        ]
+      },
+      "display_name": "Inbox",
+      "display_order": 1,
+      "hidden": false,
+      "id": "inbox",
+      "is_default": true,
+      "name": "Inbox"
+    },
+    {
+      "add_recipe": {
+        "defaults": {
+          "contexts": [],
+          "projects": [],
+          "tags": []
+        },
+        "target": {
+          "folder": "x/TaskNotes/Tasks",
+          "kind": "tasknotes"
+        }
+      },
+      "definition": {
+        "color": 4283410592,
+        "filterGroups": [
+          {
+            "conditions": [
+              {
+                "days": 14,
+                "id": "default-upcoming-c1",
+                "operator": "in_next_days",
+                "propertyName": null,
+                "type": "due_date",
+                "useInCalendarView": true,
+                "useInDistributionView": false,
+                "value": null
+              },
+              {
+                "days": 14,
+                "id": "default-upcoming-c2",
+                "operator": "in_next_days",
+                "propertyName": null,
+                "type": "scheduled_date",
+                "useInCalendarView": true,
+                "useInDistributionView": false,
+                "value": null
+              },
+              {
+                "days": 14,
+                "id": "default-upcoming-c3",
+                "operator": "in_next_days",
+                "propertyName": null,
+                "type": "start_date",
+                "useInCalendarView": true,
+                "useInDistributionView": false,
+                "value": null
+              }
+            ],
+            "id": "default-upcoming-g1",
+            "matchMode": "any"
+          },
+          {
+            "conditions": [
+              {
+                "days": null,
+                "id": "default-upcoming-c4",
+                "operator": "after_today",
+                "propertyName": null,
+                "type": "due_date",
+                "useInCalendarView": true,
+                "useInDistributionView": false,
+                "value": null
+              },
+              {
+                "days": null,
+                "id": "default-upcoming-c5",
+                "operator": "after_today",
+                "propertyName": null,
+                "type": "scheduled_date",
+                "useInCalendarView": true,
+                "useInDistributionView": false,
+                "value": null
+              },
+              {
+                "days": null,
+                "id": "default-upcoming-c6",
+                "operator": "after_today",
+                "propertyName": null,
+                "type": "start_date",
+                "useInCalendarView": true,
+                "useInDistributionView": false,
+                "value": null
+              }
+            ],
+            "id": "default-upcoming-g2",
+            "matchMode": "any"
+          },
+          {
+            "conditions": [
+              {
+                "days": null,
+                "id": "default-upcoming-c7",
+                "operator": "not_equals",
+                "propertyName": null,
+                "type": "status",
+                "useInCalendarView": true,
+                "useInDistributionView": false,
+                "value": "TaskStatus.done"
+              },
+              {
+                "days": null,
+                "id": "default-upcoming-c8",
+                "operator": "not_equals",
+                "propertyName": null,
+                "type": "status",
+                "useInCalendarView": true,
+                "useInDistributionView": false,
+                "value": "TaskStatus.cancelled"
+              }
+            ],
+            "id": "default-upcoming-g3",
+            "matchMode": "all"
+          }
+        ],
+        "filterGroupsMatchMode": "all",
+        "has_grouping": true,
+        "has_quick_filters": true,
+        "icon": "clock",
+        "sections": [
+          {
+            "id": "default-upcoming-schedule",
+            "kind": "eventQuery",
+            "query": {
+              "filterGroups": [
+                {
+                  "conditions": [
+                    {
+                      "days": null,
+                      "id": "default-upcoming-c12",
+                      "operator": "after_today",
+                      "propertyName": null,
+                      "type": "event_happens_date",
+                      "useInCalendarView": true,
+                      "useInDistributionView": true,
+                      "value": null
+                    },
+                    {
+                      "days": 13,
+                      "id": "default-upcoming-c13",
+                      "operator": "in_next_days",
+                      "propertyName": null,
+                      "type": "event_happens_date",
+                      "useInCalendarView": true,
+                      "useInDistributionView": true,
+                      "value": null
+                    },
+                    {
+                      "days": null,
+                      "id": "default-upcoming-c14",
+                      "operator": "not_equals",
+                      "propertyName": null,
+                      "type": "event_rsvp_status",
+                      "useInCalendarView": true,
+                      "useInDistributionView": true,
+                      "value": "AttendeeStatus.declined"
+                    }
+                  ],
+                  "id": "default-upcoming-g6",
+                  "matchMode": "all"
+                }
+              ],
+              "filterGroupsMatchMode": "all"
+            }
+          }
+        ],
+        "sortCriteria": [
+          {
+            "ascending": true,
+            "field": "dueDate"
+          },
+          {
+            "ascending": false,
+            "field": "priority"
+          },
+          {
+            "ascending": true,
+            "field": "alphabetical"
+          }
+        ]
+      },
+      "display_name": "Upcoming",
+      "display_order": 2,
+      "hidden": false,
+      "id": "upcoming",
+      "is_default": false,
+      "name": "Upcoming"
+    },
+    {
+      "add_recipe": {
+        "defaults": {
+          "contexts": [],
+          "projects": [],
+          "tags": []
+        },
+        "target": {
+          "folder": "x/TaskNotes/Tasks",
+          "kind": "tasknotes"
+        }
+      },
+      "definition": {
+        "color": 4285507947,
+        "filterGroups": [
+          {
+            "conditions": [
+              {
+                "days": null,
+                "id": "default-completed-today-c1",
+                "operator": "equals",
+                "propertyName": null,
+                "type": "status",
+                "useInCalendarView": true,
+                "useInDistributionView": false,
+                "value": "TaskStatus.done"
+              },
+              {
+                "days": null,
+                "id": "default-completed-today-c2",
+                "operator": "today",
+                "propertyName": null,
+                "type": "completion_date",
+                "useInCalendarView": true,
+                "useInDistributionView": false,
+                "value": null
+              }
+            ],
+            "id": "default-completed-today-g1",
+            "matchMode": "all"
+          }
+        ],
+        "filterGroupsMatchMode": "all",
+        "icon": "checkmark",
+        "sortCriteria": [
+          {
+            "ascending": false,
+            "field": "completedDate"
+          },
+          {
+            "ascending": true,
+            "field": "alphabetical"
+          }
+        ]
+      },
+      "display_name": "Completed Today",
+      "display_order": 3,
+      "hidden": false,
+      "id": "completed-today",
+      "is_default": false,
+      "name": "Completed Today"
+    },
+    {
+      "add_recipe": {
+        "defaults": {
+          "contexts": [],
+          "projects": [],
+          "tags": []
+        },
+        "target": {
+          "folder": "x/TaskNotes/Tasks",
+          "kind": "tasknotes"
+        }
+      },
+      "definition": {
+        "color": 4287270808,
+        "filterGroups": [
+          {
+            "conditions": [
+              {
+                "days": null,
+                "id": "default-cancelled-c1",
+                "operator": "equals",
+                "propertyName": null,
+                "type": "status",
+                "useInCalendarView": true,
+                "useInDistributionView": false,
+                "value": "TaskStatus.cancelled"
+              }
+            ],
+            "id": "default-cancelled-g1",
+            "matchMode": "all"
+          }
+        ],
+        "filterGroupsMatchMode": "all",
+        "has_grouping": true,
+        "icon": "cancel",
+        "sortCriteria": [
+          {
+            "ascending": false,
+            "field": "cancelledDate"
+          },
+          {
+            "ascending": true,
+            "field": "alphabetical"
+          }
+        ]
+      },
+      "display_name": "Cancelled",
+      "display_order": 4,
+      "hidden": false,
+      "id": "cancelled",
+      "is_default": false,
+      "name": "Cancelled"
+    },
+    {
+      "add_recipe": {
+        "defaults": {
+          "contexts": [],
+          "projects": [],
+          "tags": []
+        },
+        "target": {
+          "folder": "x/TaskNotes/Tasks",
+          "kind": "tasknotes"
+        }
+      },
+      "definition": {
+        "color": 4285694169,
+        "filterGroups": [],
+        "filterGroupsMatchMode": "all",
+        "has_grouping": true,
+        "icon": "board",
+        "sortCriteria": [
+          {
+            "ascending": false,
+            "field": "priority"
+          }
+        ]
+      },
+      "display_name": "Kanban",
+      "display_order": 5,
+      "hidden": false,
+      "id": "kanban",
+      "is_default": false,
+      "name": "Kanban"
+    }
+  ]
+}

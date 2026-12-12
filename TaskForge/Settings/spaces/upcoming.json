@@ -1,0 +1,215 @@
+{
+  "id": "default-upcoming",
+  "slug": "upcoming",
+  "schemaVersion": 2,
+  "name": "Upcoming",
+  "displayOrder": 2,
+  "hidden": false,
+  "defaultTags": [],
+  "defaultDueDateType": "none",
+  "defaultScheduledDateType": "none",
+  "defaultStartDateType": "none",
+  "useDailyNoteAsDefault": false,
+  "widgetUsesGrouping": true,
+  "useGlobalDisplaySettings": true,
+  "defaultListVersion": 1,
+  "defaultContexts": [],
+  "defaultProjects": [],
+  "inheritStorageSettings": true,
+  "defaultAdditionalProperties": {},
+  "quickFilterGroups": [
+    {
+      "id": "default-upcoming-this-week",
+      "name": "This week",
+      "colorIndex": 0,
+      "filterGroup": {
+        "id": "default-upcoming-g4",
+        "conditions": [
+          {
+            "id": "default-upcoming-c9",
+            "type": "due_date",
+            "operator": "in_next_days",
+            "days": 7,
+            "useInCalendarView": true,
+            "useInDistributionView": false
+          },
+          {
+            "id": "default-upcoming-c10",
+            "type": "scheduled_date",
+            "operator": "in_next_days",
+            "days": 7,
+            "useInCalendarView": true,
+            "useInDistributionView": false
+          }
+        ],
+        "matchMode": "any"
+      }
+    },
+    {
+      "id": "default-upcoming-has-due-date",
+      "name": "Has due date",
+      "colorIndex": 1,
+      "filterGroup": {
+        "id": "default-upcoming-g5",
+        "conditions": [
+          {
+            "id": "default-upcoming-c11",
+            "type": "due_date",
+            "operator": "is_not_null",
+            "useInCalendarView": true,
+            "useInDistributionView": false
+          }
+        ],
+        "matchMode": "all"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "primary",
+      "kind": "taskQuery",
+      "query": {
+        "filterGroups": [
+          {
+            "id": "default-upcoming-g1",
+            "conditions": [
+              {
+                "id": "default-upcoming-c1",
+                "type": "due_date",
+                "operator": "in_next_days",
+                "days": 14,
+                "useInCalendarView": true,
+                "useInDistributionView": false
+              },
+              {
+                "id": "default-upcoming-c2",
+                "type": "scheduled_date",
+                "operator": "in_next_days",
+                "days": 14,
+                "useInCalendarView": true,
+                "useInDistributionView": false
+              },
+              {
+                "id": "default-upcoming-c3",
+                "type": "start_date",
+                "operator": "in_next_days",
+                "days": 14,
+                "useInCalendarView": true,
+                "useInDistributionView": false
+              }
+            ],
+            "matchMode": "any"
+          },
+          {
+            "id": "default-upcoming-g2",
+            "conditions": [
+              {
+                "id": "default-upcoming-c4",
+                "type": "due_date",
+                "operator": "after_today",
+                "useInCalendarView": true,
+                "useInDistributionView": false
+              },
+              {
+                "id": "default-upcoming-c5",
+                "type": "scheduled_date",
+                "operator": "after_today",
+                "useInCalendarView": true,
+                "useInDistributionView": false
+              },
+              {
+                "id": "default-upcoming-c6",
+                "type": "start_date",
+                "operator": "after_today",
+                "useInCalendarView": true,
+                "useInDistributionView": false
+              }
+            ],
+            "matchMode": "any"
+          },
+          {
+            "id": "default-upcoming-g3",
+            "conditions": [
+              {
+                "id": "default-upcoming-c7",
+                "type": "status",
+                "operator": "not_equals",
+                "value": "TaskStatus.done",
+                "useInCalendarView": true,
+                "useInDistributionView": false
+              },
+              {
+                "id": "default-upcoming-c8",
+                "type": "status",
+                "operator": "not_equals",
+                "value": "TaskStatus.cancelled",
+                "useInCalendarView": true,
+                "useInDistributionView": false
+              }
+            ],
+            "matchMode": "all"
+          }
+        ],
+        "filterGroupsMatchMode": "all"
+      },
+      "sortCriteria": [
+        {
+          "field": "dueDate",
+          "ascending": true
+        },
+        {
+          "field": "priority",
+          "ascending": false
+        },
+        {
+          "field": "alphabetical",
+          "ascending": true
+        }
+      ],
+      "groupBy": "happensDate",
+      "kanbanMode": false,
+      "showAllKanbanColumns": false,
+      "groupSortAscending": true
+    },
+    {
+      "id": "default-upcoming-schedule",
+      "kind": "eventQuery",
+      "query": {
+        "filterGroups": [
+          {
+            "id": "default-upcoming-g6",
+            "conditions": [
+              {
+                "id": "default-upcoming-c12",
+                "type": "event_happens_date",
+                "operator": "after_today",
+                "useInCalendarView": true,
+                "useInDistributionView": true
+              },
+              {
+                "id": "default-upcoming-c13",
+                "type": "event_happens_date",
+                "operator": "in_next_days",
+                "days": 13,
+                "useInCalendarView": true,
+                "useInDistributionView": true
+              },
+              {
+                "id": "default-upcoming-c14",
+                "type": "event_rsvp_status",
+                "operator": "not_equals",
+                "value": "AttendeeStatus.declined",
+                "useInCalendarView": true,
+                "useInDistributionView": true
+              }
+            ],
+            "matchMode": "all"
+          }
+        ],
+        "filterGroupsMatchMode": "all"
+      }
+    }
+  ],
+  "icon": "clock",
+  "color": 4283410592
+}

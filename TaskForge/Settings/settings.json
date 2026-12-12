@@ -1,0 +1,315 @@
+{
+  "$schema": "./settings.schema.json",
+  "schemaVersion": 1,
+  "compatVersion": 1,
+  "updatedAt": "2026-12-04T00:24:32.560787Z",
+  "clientId": "f38aa9a9-4514-476c-bc23-39e248ef34ea",
+  "agentContract": {
+    "agent_files_generate_enabled": true
+  },
+  "appearance": {
+    "accent_color_value": 4286635492,
+    "app_language": null,
+    "app_symbol_mode": "icons",
+    "defaultOpenScreen": "taskList",
+    "enable_task_peek_modal": true,
+    "font_family": null,
+    "show_empty_properties": false,
+    "show_task_descriptions": false,
+    "task_layout_type": "compact",
+    "task_property_visibility": {
+      "orderedProperties": [
+        {
+          "enabled": true,
+          "type": "dueDates"
+        },
+        {
+          "enabled": true,
+          "type": "tags"
+        },
+        {
+          "enabled": true,
+          "type": "contexts"
+        },
+        {
+          "enabled": true,
+          "type": "projects"
+        },
+        {
+          "enabled": true,
+          "type": "recurrence"
+        },
+        {
+          "enabled": false,
+          "type": "scheduledDates"
+        },
+        {
+          "enabled": false,
+          "type": "startDates"
+        },
+        {
+          "enabled": false,
+          "type": "completedDates"
+        },
+        {
+          "enabled": false,
+          "type": "createdDates"
+        },
+        {
+          "enabled": false,
+          "type": "modifiedDates"
+        },
+        {
+          "enabled": false,
+          "type": "cancelledDates"
+        },
+        {
+          "enabled": false,
+          "type": "filePath"
+        },
+        {
+          "enabled": false,
+          "type": "fileName"
+        },
+        {
+          "enabled": false,
+          "type": "onCompletion"
+        },
+        {
+          "enabled": false,
+          "type": "description"
+        }
+      ],
+      "orderedPropertiesExtra": [
+        {
+          "index": 15,
+          "property": {
+            "enabled": true,
+            "type": "reminders"
+          }
+        }
+      ],
+      "showCancelledDates": false,
+      "showCompletedDates": false,
+      "showCreatedDates": false,
+      "showDescription": false,
+      "showDueDates": true,
+      "showFileName": false,
+      "showFilePath": false,
+      "showOnCompletion": false,
+      "showPriority": true,
+      "showRecurrence": true,
+      "showReminders": true,
+      "showScheduledDates": false,
+      "showStartDates": false,
+      "showTags": true
+    },
+    "theme_contrast": "standard",
+    "theme_custom_base": null,
+    "theme_custom_sidebar": null,
+    "theme_dark_style": "black",
+    "theme_mode": "light",
+    "theme_preset": "default"
+  },
+  "calendarEvents": {
+    "calendarAgendaCheckboxRight": false,
+    "calendarEventRecentTimeZones": "[]",
+    "defaultEventAlertMinutesBefore": null,
+    "defaultEventDurationMinutes": 60
+  },
+  "calendarFilters": {
+    "calendar_show_all_day_events": true,
+    "calendar_show_declined_events": false,
+    "calendar_single_day_agenda": false,
+    "top_level_calendar_filters": {}
+  },
+  "dockMenuBar": {
+    "taskforge.mac.show_dock_badge": true
+  },
+  "ecosystem": {
+    "app_ecosystem_preset": "obsidian"
+  },
+  "educationLifecycle": {
+    "educationOnboardingCompletedAtMs": 1796343871795
+  },
+  "exclusions": {
+    "attachments_folder": null,
+    "daily_note_template_path": null,
+    "default_project_folder": null,
+    "excluded_content_strings": [],
+    "excluded_filename_patterns": [],
+    "excluded_folders": [],
+    "file_watching_enabled": true,
+    "meeting_note_attendees_only": true,
+    "meeting_note_banner": true,
+    "meeting_note_format": "[Meetings/]YYYY-MM-DD {{title}}",
+    "meeting_note_template_path": null,
+    "new_notes_folder": null,
+    "new_tasks_file": null,
+    "new_tasks_header": null,
+    "prefer_shortest_wikilink_path": true,
+    "required_tags": []
+  },
+  "general": {
+    "allow_editing_task_timestamps": false,
+    "archived_tasks_file": "TaskForge-Archive.md",
+    "complete_parent_with_last_subtask": true,
+    "default_quick_add_list_id": null,
+    "first_day_of_week": 0,
+    "first_day_of_week_automatic": true,
+    "infer_tags_from_frontmatter": false,
+    "inline_task_format": "obsidianTasks",
+    "new_task_opens_in": "quickComposer",
+    "parse_markdown_tasks_enabled": false,
+    "prompt_obsidian_sync": false,
+    "quick_add_default_date_type": "due",
+    "recurrence_on_next_line": false,
+    "remove_scheduled_date_on_recurrence": false,
+    "stamp_on_order": null,
+    "stamp_task_ids": true,
+    "taskgenius_write_format": "dataview",
+    "tasks_overdue_on_due_date": false,
+    "use_24_hour_format": false,
+    "use_24_hour_format_automatic": true,
+    "use_quick_add_dialog": true
+  },
+  "notifications": {
+    "badge_count_list_id": null,
+    "badge_count_section_ids": null,
+    "daily_note_format": null,
+    "daily_notes_enabled": true,
+    "daily_summaries": [],
+    "use_daily_note_as_default": false,
+    "use_filename_as_scheduled_date": false
+  },
+  "priorityColors": {
+    "customPriorityColorHigh": null,
+    "customPriorityColorHighest": null,
+    "customPriorityColorLow": null,
+    "customPriorityColorLowest": null,
+    "customPriorityColorMedium": null
+  },
+  "priorityNames": {
+    "customPriorityNameHigh": null,
+    "customPriorityNameHighest": null,
+    "customPriorityNameLow": null,
+    "customPriorityNameLowest": null,
+    "customPriorityNameMedium": null,
+    "customPriorityNameNone": null,
+    "hiddenPriorityHigh": false,
+    "hiddenPriorityHighest": false,
+    "hiddenPriorityLow": false,
+    "hiddenPriorityLowest": false,
+    "hiddenPriorityMedium": false,
+    "nonePrioritySortAfterMedium": false
+  },
+  "spaceDefaultsMigration": {
+    "default_space_version_applied": null
+  },
+  "statusNames": {
+    "customStatusClosedBlocked": false,
+    "customStatusClosedDeferred": false,
+    "customStatusClosedInProgress": false,
+    "customStatusClosedOnHold": false,
+    "customStatusClosedPlanned": false,
+    "customStatusClosedReady": false,
+    "customStatusClosedSomeday": false,
+    "customStatusNameBlocked": null,
+    "customStatusNameCancelled": null,
+    "customStatusNameDeferred": null,
+    "customStatusNameDone": null,
+    "customStatusNameInProgress": null,
+    "customStatusNameOnHold": null,
+    "customStatusNamePlanned": null,
+    "customStatusNameReady": null,
+    "customStatusNameSomeday": null,
+    "customStatusNameTodo": null,
+    "customStatusSymbolBlocked": null,
+    "customStatusSymbolCancelled": null,
+    "customStatusSymbolDeferred": null,
+    "customStatusSymbolInProgress": null,
+    "customStatusSymbolOnHold": null,
+    "customStatusSymbolPlanned": null,
+    "customStatusSymbolReady": null,
+    "customStatusSymbolSomeday": null,
+    "hiddenStatusBlocked": false,
+    "hiddenStatusCancelled": false,
+    "hiddenStatusDeferred": false,
+    "hiddenStatusInProgress": false,
+    "hiddenStatusOnHold": false,
+    "hiddenStatusPlanned": false,
+    "hiddenStatusReady": false,
+    "hiddenStatusSomeday": false
+  },
+  "taskContextMenu": {
+    "task_context_menu_enabled_actions": []
+  },
+  "taskDefaults": {
+    "default_additional_properties": {},
+    "default_contexts": [],
+    "default_due_date_days_offset": null,
+    "default_due_date_specific_date": null,
+    "default_due_date_type": "none",
+    "default_due_time_hour": null,
+    "default_due_time_minute": null,
+    "default_new_task_tags": [],
+    "default_on_completion": "keep",
+    "default_priority": null,
+    "default_projects": [],
+    "default_reminders": [],
+    "default_reminders_configured": false,
+    "default_scheduled_date_days_offset": null,
+    "default_scheduled_date_specific_date": null,
+    "default_scheduled_date_type": "none",
+    "default_scheduled_time_hour": null,
+    "default_scheduled_time_minute": null,
+    "default_start_date_days_offset": null,
+    "default_start_date_specific_date": null,
+    "default_start_date_type": "none",
+    "default_start_time_hour": null,
+    "default_start_time_minute": null,
+    "default_status": null,
+    "include_created_date_on_new_tasks": true,
+    "inherit_parent_dates_on_subtasks": false,
+    "inherit_parent_fields_on_subtasks": true
+  },
+  "taskNotes": {
+    "archive_from_section_prefix": null,
+    "archive_same_file_section_header": null,
+    "archive_to_same_file": false,
+    "parse_task_notes_body_inline_tasks": false,
+    "task_file_parent_encoding": "projectsLink",
+    "task_notes_archive_folder": "x/TaskNotes/Archive",
+    "task_notes_body_template": "",
+    "task_notes_custom_filename_template": "{{title}}",
+    "task_notes_default_folder": "x/TaskNotes/Tasks",
+    "task_notes_enabled": true,
+    "task_notes_field_complete_instances": "complete_instances",
+    "task_notes_field_completed_date": "completedDate",
+    "task_notes_field_contexts": "contexts",
+    "task_notes_field_date_created": "dateCreated",
+    "task_notes_field_date_modified": "dateModified",
+    "task_notes_field_due": "due",
+    "task_notes_field_parent": "parent",
+    "task_notes_field_priority": "priority",
+    "task_notes_field_projects": "projects",
+    "task_notes_field_recurrence": "recurrence",
+    "task_notes_field_recurrence_anchor": "recurrence_anchor",
+    "task_notes_field_reminders": "reminders",
+    "task_notes_field_scheduled": "scheduled",
+    "task_notes_field_status": "status",
+    "task_notes_field_title": "title",
+    "task_notes_filename_format": "title",
+    "task_notes_identification_method": "tag",
+    "task_notes_maintain_due_date_offset": false,
+    "task_notes_property_name": null,
+    "task_notes_property_value": null,
+    "task_notes_tag": "task",
+    "task_notes_use_body_template": false,
+    "use_task_notes_as_default": true
+  },
+  "taskNotesMappings": {
+    "tasknotes_priority_mappings": "{\"medium\":[\"normal\",\"medium\",\"med\",\"moderate\",\"3\"]}",
+    "tasknotes_status_mappings": null
+  }
+}
