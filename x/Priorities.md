@@ -11,7 +11,7 @@ updated: 2026-12-12
 
 ## Right now (this week)
 
-1. ~~**Catch up in school**~~ **Closed Dec 12, 2026.** Fall 2026 is over. Dave didn't pass (his first and only fail). Nothing left to catch up on; the [[Catch Up Plan]] is retired. What school looks like next is still open (see the Agent Log).
+1. ~~**Catch up in school**~~ **Closed Dec 12, 2026.** Fall 2026 is over. Dave didn't pass. Nothing left to catch up on; the [[Catch Up Plan]] is retired. **Dave is taking a break from school through at least spring 2027** (decided Dec 12; he may revisit in a couple of weeks). Agents: don't push school or re-enrollment; if he raises it, help him think it through.
 2. **Family baseline** Present with Cyrus and Camille; household cards held. This is the floor, not a project.
 3. **Health & fitness**
 
