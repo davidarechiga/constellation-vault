@@ -2,6 +2,11 @@
 
 > Shared log for every AI agent working in this vault. Newest entry on top. Format and rules: `x/AGENTS.md`.
 
+### 2026-12-12 · Claude Code (Fall 2026 archived)
+- Did: Dave asked to archive everything for the fall semester. Moved `Efforts/On/BCC Fall 2026/` (BUS 10, Social Media Marketing, Catch Up Plan, the Bocas Shark Tank folder and canvas, 19 files) to `Starting Over Archive/A - The Observatory/Archive/2026 BCC Fall Semester/`, next to the 2024 and Fall 2025 term folders. Renamed its folder note to match. Removed the BCC lines from [[On]] and [[Efforts]]; updated "Where things live" in `x/AGENTS.md`.
+- Decided: Moved the whole folder with git, nothing deleted. Left [[Priorities]] alone (Dave's; its struck-through links still resolve by note name). This supersedes the earlier "left the class folders where they are" entry below. Snapshotted Dave's pending edits first, including the new `TaskForge/` settings folder.
+- Open / needs Dave: Nothing for the archive. The Shark Tank Google Doc and the Whiteboard artifact live outside the vault and were not touched.
+
 ### 2026-12-12 · Claude Code (Fall 2026 closed)
 - Did: Dave said Fall 2026 is finished and he didn't pass. Crossed off "Catch up in school" and "Finish BCC Fall 2026" in [[Priorities]], retired [[Catch Up Plan]] by note (file untouched), and updated the paste-in box in [[AI Instructions]] for ChatGPT, Claude app and Gemini.
 - Decided: Left the class folders and notes where they are; they're a record, not clutter. Did not guess which class or what grade.

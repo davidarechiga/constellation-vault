@@ -28,7 +28,7 @@ Dave's system isn't what usually breaks. What breaks is his focus on what matter
 Vault path: `/Users/davidarechiga/Constellation/` (quote paths, since folder names have spaces).
 
 - `+ Inbox/`: where new notes land. Sort them into the folders below.
-- `Efforts/On/BCC Fall 2026/`: current classes (BUS 10 Intro to Business, Social Media Marketing)
+- No classes are active (Dave is on a school break). The Fall 2026 classes (BUS 10 Intro to Business, Social Media Marketing) are archived in `Starting Over Archive/A - The Observatory/Archive/2026 BCC Fall Semester/`.
 - `Efforts/`: active work, by state (On, Ongoing, Simmering, Sleeping). Simmering doubles as the project inbox for new project ideas. `Atlas/`: knowledge and sources. `Calendar/`: daily and weekly notes. `x/`: templates, attachments, TaskNotes, and the canonical vault documentation (`AGENTS.md`, `GEMINI.md`, `Priorities.md`, `Agent Log.md`). Claude Code's `CLAUDE.md` lives in `.claude/`, which Claude Code reads automatically and Obsidian hides. The root normally holds only folders; `AGENTS.md` is the intentional exception that bootstraps instruction discovery.
 - `Starting Over Archive/`: everything from before the Nov 2, 2026 reset. Read from it freely. Bring a note back out only when Dave actually needs it.
 - `x/TaskNotes/`: task plugin views and tasks
