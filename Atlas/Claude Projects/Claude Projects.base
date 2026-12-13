@@ -1,0 +1,27 @@
+filters:
+  and:
+    - type == "claude-project"
+properties:
+  artifact:
+    displayName: Artifact
+  use:
+    displayName: Use
+  created:
+    displayName: Created
+  last_modified:
+    displayName: Last modified
+  dev_log:
+    displayName: Dev log
+views:
+  - type: table
+    name: All projects
+    order:
+      - file.name
+      - artifact
+      - use
+      - created
+      - last_modified
+      - dev_log
+    sort:
+      - property: last_modified
+        direction: DESC

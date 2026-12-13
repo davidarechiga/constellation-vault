@@ -2,6 +2,11 @@
 
 > Shared log for every AI agent working in this vault. Newest entry on top. Format and rules: `x/AGENTS.md`.
 
+### 2026-12-13 · Claude Code (Claude Projects database)
+- Did: Added `Atlas/Claude Projects/`: a folder note, `Claude Projects.base` (table, newest first) and a note plus a dev log note for each of the 12 published artifacts. Properties: artifact, use, created, last_modified, dev_log.
+- Decided: Used an Obsidian Base (no Dataview). `use` lines are guesses from titles; `last_modified` is from the artifact list; `created` is blank because the artifact list doesn't give it.
+- Open / needs Dave: Check the `use` lines and fill in `created`. Branch is committed in a worktree, not yet on `main`.
+
 ### 2026-12-12 · Claude Code (Fall 2026 archived)
 - Did: Dave asked to archive everything for the fall semester. Moved `Efforts/On/BCC Fall 2026/` (BUS 10, Social Media Marketing, Catch Up Plan, the Bocas Shark Tank folder and canvas, 19 files) to `Starting Over Archive/A - The Observatory/Archive/2026 BCC Fall Semester/`, next to the 2024 and Fall 2025 term folders. Renamed its folder note to match. Removed the BCC lines from [[On]] and [[Efforts]]; updated "Where things live" in `x/AGENTS.md`.
 - Decided: Moved the whole folder with git, nothing deleted. Left [[Priorities]] alone (Dave's; its struck-through links still resolve by note name). This supersedes the earlier "left the class folders where they are" entry below. Snapshotted Dave's pending edits first, including the new `TaskForge/` settings folder.
