@@ -1,7 +1,7 @@
 # Claude Projects
 
-Database of everything built as a Claude artifact. One note per project (properties: artifact link, use, created, last modified, dev log link), plus a dev log note for each. The table is [[Claude Projects.base]].
+Database of everything built as a Claude artifact. Each project has its own folder with a folder note (the project record: artifact link, use, created, last modified, dev log link) and a `<Name> Dev Log` note. The table is [[Claude Projects.base]].
 
-To add a project: copy an existing project note, change the properties, and add a matching `<Name> Dev Log` note.
+To add a project: copy an existing project folder, rename the folder and both notes, and change the properties.
 
 ![[Claude Projects.base]]
