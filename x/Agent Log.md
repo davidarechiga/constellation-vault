@@ -5,7 +5,8 @@
 ### 2026-12-17 · Claude Code (NFC Talking Cards idea)
 - Did: Dave shared the KOKODI Dinosaur Talking Pen and wants to build a version with NFC tags around the house. Added [[NFC Talking Cards]] to `Efforts/Simmering/` with two build paths (iPhone Shortcuts prototype, or ESP32 + NFC reader device) and a choking-hazard note for Cyrus.
 - Decided: Simmering, since the album release and health come first in [[Priorities]]. Told Dave in one line.
-- Open / needs Dave: Path A (phone test) or Path B (dedicated dino device) first. Files are written but not yet committed or pushed.
+- Update: Dave chose Path A and it worked: one tag plus a Shortcuts NFC automation speaks on tap. Result recorded in the note.
+- Open / needs Dave: Record voice clips and add more tags when there's room. Path B (dedicated device) stays shelved.
 
 ### 2026-12-13 · Claude Code (Claude Projects database)
 - Did: Added `Atlas/Claude Projects/`: a folder note, `Claude Projects.base` (table, newest first) and a folder per each of the 12 published artifacts, each with a folder note (the project record) and a dev log note. Properties: artifact, use, created, last_modified, dev_log.
