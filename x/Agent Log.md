@@ -2,6 +2,9 @@
 
 > Shared log for every AI agent working in this vault. Newest entry on top. Format and rules: `x/AGENTS.md`.
 
+### 2026-12-17 · Claude Code (Ableton moved to On)
+- Did: Dave said Ableton Hybrid Library Migration is getting real time. Moved its folder from `Efforts/Simmering/` to `Efforts/On/`, changed its tag to `effort/on`, and updated [[On]], [[Simmering]] and [[Efforts]].
+
 ### 2026-12-17 · Claude Code (more efforts for TaskForge)
 - Did: Dave wanted the project list exhaustive in TaskForge. Added `Efforts/On/Only Talks 2 Ghosts Release/` (new effort note, high priority, next step from [[Priorities]], links to the archived project note) and moved `Ableton Hybrid Library Migration` from `+ Inbox/` into `Efforts/Simmering/` (its own folder and folder note). Both tagged `task`; the Ableton note's `status: active` became `status: open`. Updated [[On]], [[Simmering]] and [[Efforts]]. Snapshotted Dave's pending Views and TaskForge device edits first.
 - Decided: Named the release effort "... Release" so its wikilink doesn't collide with the archived "Only Talks 2 Ghosts" notes, which stay in the archive. Ableton went to Simmering (the project inbox) since Dave didn't pick a state. Left goals (180 lbs, bed by 11pm) and old archived releases out.
