@@ -2,11 +2,15 @@
 aliases:
   - Ableton Library Migration
 tags:
+  - task
+  - effort/simmering
   - music-production
   - ableton
   - checklist
 type: project
-status: active
+title: Ableton Hybrid Library Migration
+status: open
+priority: normal
 created: 2026-11-14
 modified: 2026-11-14
 ---
