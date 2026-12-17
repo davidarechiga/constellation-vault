@@ -1,6 +1,12 @@
 ---
 type: effort
-status: simmering
+title: Project Minimize
+status: open
+priority: normal
+scheduled: 2027-01-01
+tags:
+  - task
+  - effort/simmering
 created: 2026-11-07
 deadline: 2027-07
 related:

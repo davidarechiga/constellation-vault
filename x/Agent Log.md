@@ -2,6 +2,11 @@
 
 > Shared log for every AI agent working in this vault. Newest entry on top. Format and rules: `x/AGENTS.md`.
 
+### 2026-12-17 · Claude Code (efforts are the task notes)
+- Did: Dave wanted no copies. Removed the three task notes I made in `x/TaskNotes/Tasks/` and instead tagged the effort notes themselves (`task`, `effort/<state>`, plus `status: open`, `priority`) so TaskForge reads them where they live. Project Minimize's old `status: simmering` became `status: open`; the state is now the folder and the `effort/` tag. Minimize keeps `scheduled: 2027-01-01`.
+- Decided: Tag-based detection (`identification.method: tag` in TaskForge's dialect), so no folder move needed. Supersedes the entry below.
+- Open / needs Dave: Confirm the three efforts show in TaskForge. New efforts need the `task` tag to appear.
+
 ### 2026-12-17 · Claude Code (efforts as task notes)
 - Did: Dave asked to put all his efforts into task notes so they show in TaskForge. Created `x/TaskNotes/Tasks/` (plus folder note) with one task per effort: Keep being a better husband (Ongoing), Start Project Minimize (Simmering, scheduled 2027-01-01), Pick the 24-7 Live TV software approach (Simmering, low, no date). Each has the `task` tag and a `projects` wikilink to its effort note.
 - Decided: Task titles differ from the effort note names so wikilinks stay unambiguous. The Jan 1, 2027 date for Minimize comes from "main push starts Jan 2027" in its note. On and Sleeping are empty, so nothing to add.

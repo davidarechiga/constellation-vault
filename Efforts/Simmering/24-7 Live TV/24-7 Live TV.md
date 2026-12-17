@@ -1,6 +1,11 @@
 ---
 type: effort
-status: simmering
+title: 24-7 Live TV
+status: open
+priority: low
+tags:
+  - task
+  - effort/simmering
 created: 2026-11-12
 related:
   - "[[Priorities]]"
