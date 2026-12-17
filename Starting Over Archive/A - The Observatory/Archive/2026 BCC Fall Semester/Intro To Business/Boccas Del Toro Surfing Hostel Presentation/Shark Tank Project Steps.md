@@ -60,3 +60,4 @@ BUS 10 bans AI-written work and scans for it. Use AI for research, quizzing and 
 
 - [[Bocas Hostel Research]]
 - [[Bocas Surf Hostel - Carenero Research]]
+- [[Ola Verde Pitch Video - Text Slots]]

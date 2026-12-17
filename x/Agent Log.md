@@ -2,6 +2,10 @@
 
 > Shared log for every AI agent working in this vault. Newest entry on top. Format and rules: `x/AGENTS.md`.
 
+### 2026-12-17 · Claude Code (Shark Tank notes re-archived)
+- Did: Two Shark Tank notes had reappeared in `Efforts/On/BCC Fall 2026/`. Moved `Ola Verde Pitch Video - Text Slots` into the 2026 BCC Fall Semester archive, and moved the newer `Shark Tank Project Steps` over the archived copy (it only adds the link to the text slots note). Removed the empty leftover folders.
+- Open / needs Dave: If the phone or another device still has `Efforts/On/BCC Fall 2026/`, Obsidian Sync may recreate it.
+
 ### 2026-12-17 · Claude Code (efforts are the task notes)
 - Did: Dave wanted no copies. Removed the three task notes I made in `x/TaskNotes/Tasks/` and instead tagged the effort notes themselves (`task`, `effort/<state>`, plus `status: open`, `priority`) so TaskForge reads them where they live. Project Minimize's old `status: simmering` became `status: open`; the state is now the folder and the `effort/` tag. Minimize keeps `scheduled: 2027-01-01`.
 - Decided: Tag-based detection (`identification.method: tag` in TaskForge's dialect), so no folder move needed. Supersedes the entry below.
