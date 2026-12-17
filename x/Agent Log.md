@@ -20,6 +20,17 @@
 - Update: Dave is taking a break from school through at least spring 2027, may revisit in a couple of weeks. Recorded in [[Priorities]] and [[AI Instructions]]. Album release moves up as the first creative item once family and health are covered.
 - Open / needs Dave: He wants to start using TaskNotes. Seed a small live task list in a fresh session (live folder `x/TaskNotes/Tasks` is still empty); keep it light.
 
+### 2026-12-12 · Claude
+- Did: Advised on neighborhood kid's SIR Charizard (Obsidian Flames, LP, ~$60–80); planned possible kids' TCG event.
+- Decided: v1 = simple play event (2 Battle Academy boxes, public spot, parents invited, Camille + Cyrus there). Collecting workshop = v2, only after v1 happens.
+- Open / needs Dave: No buying/selling/trading with neighborhood kids (Rare Orbit conflict). Event waits until school is caught up.
+
+
+### 2026-12-05 · Claude Code (Ola Verde video text slots)
+- Did: Read the 720 style frames in `Movies/Shark Tank Media/Style Frames` and listed all 23 placeholder text elements in [[Ola Verde Pitch Video - Text Slots]], with Dave's own words from the research notes beside each slot where they fit. Linked it from [[Shark Tank Project Steps]].
+- Decided: Wrote no new copy, because BUS 10 bans AI-written work and the video is part of the pitch.
+- Open / needs Dave: The tagline, mission and vision are still blank in the brainstorm doc, so about half the slots have nothing to fill them yet. Not committed to git.
+
 ### 2026-12-03 · Claude Code (TaskNotes cleanup)
 - Update: Views didn't hide the old tasks on the phone app, so retagged 60 archived notes in frontmatter: `task` -> `archive-task` (two body examples left alone). The phone app had also been adding `id`/`dateModified` to those notes; committed with them. `tag:#archive-task` finds them. Live tasks still empty.
 - Did: Found why Dave's phone task app showed 27 stale Feb 2026 tasks: TaskNotes identifies tasks by the `task` tag, and the pre-reset tasks in `Starting Over Archive/` (E - The Foundry/Tasks, ~55 notes) still carry it. The views also filtered on the old `A - The Observatory/...` template path. Changed that filter to exclude `Starting Over Archive` in all `x/TaskNotes/Views/*.base`.

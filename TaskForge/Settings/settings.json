@@ -2,7 +2,7 @@
   "$schema": "./settings.schema.json",
   "schemaVersion": 1,
   "compatVersion": 1,
-  "updatedAt": "2026-12-04T00:24:32.560787Z",
+  "updatedAt": "2026-12-17T20:30:12.733727Z",
   "clientId": "f38aa9a9-4514-476c-bc23-39e248ef34ea",
   "agentContract": {
     "agent_files_generate_enabled": true
@@ -145,7 +145,7 @@
     "meeting_note_format": "[Meetings/]YYYY-MM-DD {{title}}",
     "meeting_note_template_path": null,
     "new_notes_folder": null,
-    "new_tasks_file": null,
+    "new_tasks_file": "TaskForge.md",
     "new_tasks_header": null,
     "prefer_shortest_wikilink_path": true,
     "required_tags": []
