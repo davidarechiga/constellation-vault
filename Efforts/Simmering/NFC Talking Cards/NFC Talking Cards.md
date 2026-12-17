@@ -33,7 +33,11 @@ Cyrus is 10 months old (as of Dec 2026). Loose tags and coin cells are choking h
 
 Cyrus is too young for the 2-8 age range yet, so there's no rush. Simmer until the "Only Talks 2 Ghosts" release is out and the house settles. A Path A test is the only thing worth doing before that.
 
+## Result
+
+**Dec 17, 2026: Path A proof of concept passed.** One NTAG sticker plus an iPhone Shortcuts NFC automation (Speak Text) speaks when tapped. Next, when there's room: record real voice clips and add a few more tags (fridge, River's bowl, front door).
+
 ## Open
 
-- Path A first, or go straight to Path B?
+- Path B (dedicated dino device): only if the phone version stops being enough
 - List of 10 starter tags (places, objects, people)
