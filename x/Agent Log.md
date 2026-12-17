@@ -2,6 +2,11 @@
 
 > Shared log for every AI agent working in this vault. Newest entry on top. Format and rules: `x/AGENTS.md`.
 
+### 2026-12-17 · Claude Code (NFC Talking Cards idea)
+- Did: Dave shared the KOKODI Dinosaur Talking Pen and wants to build a version with NFC tags around the house. Added [[NFC Talking Cards]] to `Efforts/Simmering/` with two build paths (iPhone Shortcuts prototype, or ESP32 + NFC reader device) and a choking-hazard note for Cyrus.
+- Decided: Simmering, since the album release and health come first in [[Priorities]]. Told Dave in one line.
+- Open / needs Dave: Path A (phone test) or Path B (dedicated dino device) first. Files are written but not yet committed or pushed.
+
 ### 2026-12-13 · Claude Code (Claude Projects database)
 - Did: Added `Atlas/Claude Projects/`: a folder note, `Claude Projects.base` (table, newest first) and a folder per each of the 12 published artifacts, each with a folder note (the project record) and a dev log note. Properties: artifact, use, created, last_modified, dev_log.
 - Decided: Used an Obsidian Base (no Dataview). `use` lines are guesses from titles; `last_modified` is from the artifact list; `created` is blank because the artifact list doesn't give it.
