@@ -2,6 +2,11 @@
 
 > Shared log for every AI agent working in this vault. Newest entry on top. Format and rules: `x/AGENTS.md`.
 
+### 2026-12-19 · Claude Code (Developer folder projects added as efforts)
+- Did: Dave asked for an inventory before building a routine. Swept `~/Developer` (READMEs, status files, git history only; code not read) and added 9 effort notes. On: GTA VI Exploration Companion Build, Pixelglitch Leadgen CRM. Ongoing: Constellation App, Starting Solids App, Sprawling Link Page. Simmering: F1 Guide, Codec Groovebox, Browser Homepage, Arechiga House Web. Updated [[On]], [[Ongoing]], [[Simmering]], [[Efforts]]. Saved a memory note that code lives in `~/Developer`.
+- Decided: Dave's rule was active to On, live or completed to Ongoing, not started to Simmering. I judged each from last-touched dates and status files, so some placements are guesses.
+- Open / needs Dave: Confirm placements (Pixelglitch CRM and Arechiga House Web are the shakiest). Still to do: a prompt for other AIs to list the past year's requests (given in chat), the ideas brain dump, and the routine (new session). Health/fitness, fatherhood, friends and hobbies have no effort notes yet. The 180 lbs goal runs out Dec 31.
+
 ### 2026-12-17 · Claude Code (Ableton moved to On)
 - Did: Dave said Ableton Hybrid Library Migration is getting real time. Moved its folder from `Efforts/Simmering/` to `Efforts/On/`, changed its tag to `effort/on`, and updated [[On]], [[Simmering]] and [[Efforts]].
 
