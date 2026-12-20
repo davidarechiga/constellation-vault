@@ -11,6 +11,8 @@ created: 2026-12-17
 related:
   - "[[Priorities]]"
   - "[[8 August Only Talks 2 Ghosts]]"
+dateModified: 2026-12-17T12:47:11.975-08:00
+id: mxs15u1t
 ---
 
 # Only Talks 2 Ghosts Release
